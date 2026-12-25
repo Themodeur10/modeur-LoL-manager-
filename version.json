@@ -1,7 +1,8 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "notes": [
-    "Winrate du matchup pendant la sélection",
-    "Build adapté à l'équipe adverse : l'anti-soin est placé dans l'ordre d'achat"
+    "Un conseil contre chaque champion adverse",
+    "Les runes les plus jouées face à ton adversaire direct",
+    "Runes et objets par matchup dans la page Matchups"
   ]
 }

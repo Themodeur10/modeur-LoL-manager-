@@ -3,7 +3,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.11.0 pour Windows](ModeurLolManager-0.11.0-windows.zip?raw=true)**
+**[Télécharger la version 0.12.0 pour Windows](ModeurLolManager-0.12.0-windows.zip?raw=true)**
 <!-- /version -->
 
 ![Accueil de l'app](captures/accueil.png)
@@ -15,7 +15,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **En partie** : pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
 - **Matchup et build** : le winrate de ton champion face à ton adversaire direct probable, et un ordre d'achat qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox.
 - **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ta courbe de LP et des objectifs à te fixer.
-- **Notes de matchup** : tes propres notes contre un champion, rappelées en sélection et en partie.
+- **Notes et conseils de matchup** : un conseil contre chaque champion, les runes les plus jouées face à lui, et tes propres notes, rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix.
