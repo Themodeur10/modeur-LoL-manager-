@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.24.0 · 25 décembre 2026
+
+- **Téléportation de quête** : dans le panneau Adversaires, sa case est toujours là pour l'adversaire du haut qui n'a pas pris la Téléportation, et un clic lance son compteur de 6:30, que la quête soit finie ou non.
+- **Quête finie avec Téléportation** : clique sur le délai en couleur à côté du sort pour lancer le compteur réduit de 30 secondes. Un clic sur le sort lance le délai habituel.
+- **Bouton retour** : la flèche à gauche de la recherche ramène à la page d'avant, là où tu en étais, avec les parties encore dépliées. Le bouton de côté de la souris et Alt + flèche gauche marchent aussi.
+
 ## 0.23.0 · 25 décembre 2026
 
 - **Un overlay par mode** : en haut de la page Overlays, choisis Draft, ARAM, Mayhem ou Arena et modifie ses panneaux, leurs places et leurs options. Les autres modes ne bougent pas.

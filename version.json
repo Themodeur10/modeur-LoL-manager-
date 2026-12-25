@@ -1,10 +1,8 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "notes": [
-    "Un overlay par mode : en haut de la page Overlays, choisis Draft, ARAM, Mayhem ou Arena et modifie ses panneaux, leurs places et leurs options. Les autres modes ne bougent pas.",
-    "Tout seul en partie : l'overlay du mode s'affiche au début de la partie. Au premier clic sur un mode, chacun reçoit une copie de ton overlay actuel, donc rien ne change avant que tu y touches.",
-    "Mayhem à part : il ne partage plus son overlay avec l'ARAM.",
-    "Panneaux conseillés : un bouton met les panneaux utiles au mode choisi, et « Annuler » revient en arrière.",
-    "Retour du poro de Noël : il revient dans le menu, avec d'autres petits poros. Tu peux les couper dans Réglages."
+    "Téléportation de quête : dans le panneau Adversaires, sa case est toujours là pour l'adversaire du haut qui n'a pas pris la Téléportation, et un clic lance son compteur de 6:30, que la quête soit finie ou non.",
+    "Quête finie avec Téléportation : clique sur le délai en couleur à côté du sort pour lancer le compteur réduit de 30 secondes. Un clic sur le sort lance le délai habituel.",
+    "Bouton retour : la flèche à gauche de la recherche ramène à la page d'avant, là où tu en étais, avec les parties encore dépliées. Le bouton de côté de la souris et Alt + flèche gauche marchent aussi."
   ]
 }
