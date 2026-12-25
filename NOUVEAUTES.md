@@ -2,6 +2,14 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.22.0 · 25 décembre 2026
+
+- **Ton pool en premier** : il s'affiche en haut de la sélection dès le début, même dans une partie personnalisée que l'app ne reconnaissait pas.
+- **Un pool à la fois** : un seul pool est actif, et tu peux en changer pendant la sélection. Si tu en avais plusieurs actifs, seul le premier le reste. Les autres sont gardés.
+- **Deux winrates par champion** : contre ton vis-à-vis, et global selon les picks des deux équipes.
+- **Conseils** : l'app conseille un champion du pool et les runes au meilleur winrate. Elle ne choisit rien à ta place.
+- **Pages expliquées** : Matchups et Mes pools disent à quoi elles servent.
+
 ## 0.21.0 · 25 décembre 2026
 
 - **Mes builds** : crée tes propres runes et tes propres objets pour chaque champion, puis importe-les dans LoL en un clic. Tu les retrouves pendant la sélection, et tes objets passent avant le build conseillé au verrouillage.

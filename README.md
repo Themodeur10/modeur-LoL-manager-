@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.21.0 pour Windows](ModeurLolManager-0.21.0-windows.zip?raw=true)**
+**[Télécharger la version 0.22.0 pour Windows](ModeurLolManager-0.22.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -20,8 +20,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
   - un build conseillé qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox, à importer en un clic ;
   - les runes les plus jouées face à ton adversaire direct, à importer aussi ;
   - un conseil contre chaque champion adverse ;
-  - les champions de tes pools, avec leur winrate contre ton vis-à-vis et celui, estimé, de ton équipe selon les champions déjà choisis des deux côtés. L'app conseille le premier, tu choisis. Si l'app se trompe d'adversaire, tu la corriges en un clic.
-- **Mes pools** : autant de pools de 6 champions que tu veux, à activer ou à couper, avec le winrate global de chacun.
+  - ton pool actif en haut de la page dès le début, avec deux winrates par champion : contre ton vis-à-vis, et global selon les picks des deux équipes. L'app conseille le premier, tu choisis. Si l'app se trompe d'adversaire, tu la corriges en un clic.
+- **Mes pools** : autant de pools de 6 champions que tu veux, un seul actif à la fois, avec le winrate global de chacun.
 - **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe.
 - **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL.
