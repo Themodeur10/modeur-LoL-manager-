@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.17.0 · 25 décembre 2026
+
+- **Pool de champions** : enregistre tes champions à chaque poste. Pendant la sélection, l'app compare leurs winrates face à ton vis-à-vis.
+- **Vis-à-vis** : si l'app se trompe d'adversaire direct, tu la corriges en un clic. Le build et les runes suivent.
+
 ## 0.16.0 · 25 décembre 2026
 
 - **Patch notes** : après chaque mise à jour, l'app te montre ce qui a changé. Toutes les notes restent dans Réglages > Nouveautés.
