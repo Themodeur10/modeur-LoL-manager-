@@ -1,9 +1,7 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "notes": [
-    "Thème de Noël, avec chaque décoration au choix dans Réglages > Apparence",
-    "Préréglages d'overlay en un clic pour la Faille, l'ARAM, Mayhem et l'Arena",
-    "Progression et bilan séparés pour l'ARAM, Mayhem, l'Arena et TFT",
-    "La page TFT s'ouvre au début d'une partie de TFT"
+    "Patch notes : après chaque mise à jour, l'app te montre ce qui a changé. Toutes les notes restent dans Réglages > Nouveautés.",
+    "Nouveau logo : l'app a enfin son propre logo, MLM. Il met son bonnet pendant le thème de Noël, et tu peux le lui retirer dans Réglages > Apparence."
   ]
 }

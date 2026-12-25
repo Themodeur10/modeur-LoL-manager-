@@ -1,10 +1,14 @@
+![Logo MLM](captures/logo.png)
+
 # ModeurLolManager
 
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.15.0 pour Windows](ModeurLolManager-0.15.0-windows.zip?raw=true)**
+**[Télécharger la version 0.16.0 pour Windows](ModeurLolManager-0.16.0-windows.zip?raw=true)**
 <!-- /version -->
+
+[Voir les nouveautés de chaque version](NOUVEAUTES.md)
 
 ![Accueil de l'app](captures/accueil.png)
 
@@ -48,7 +52,7 @@ Les joueurs sont fictifs. Leurs icônes aussi, sauf sur la page TFT.
 
 L'app n'est pas signée, donc Windows peut afficher un écran bleu. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
 
-Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Réglages > Mises à jour**.
+Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Réglages > Mises à jour**. Après chaque mise à jour, elle te montre ce qui a changé.
 
 ## Raccourcis
 

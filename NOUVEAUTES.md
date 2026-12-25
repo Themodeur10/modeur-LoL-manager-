@@ -1,0 +1,45 @@
+# Nouveautés
+
+Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
+
+## 0.16.0 · 25 décembre 2026
+
+- **Patch notes** : après chaque mise à jour, l'app te montre ce qui a changé. Toutes les notes restent dans Réglages > Nouveautés.
+- **Nouveau logo** : l'app a enfin son propre logo, MLM. Il met son bonnet pendant le thème de Noël, et tu peux le lui retirer dans Réglages > Apparence.
+
+## 0.15.0 · 25 décembre 2026
+
+- **Thème de Noël** : neige, guirlande, village et poro, du 1er décembre au 6 janvier. Chaque décoration s'active ou se coupe dans Réglages > Apparence.
+- **Préréglages en un clic** : un overlay tout prêt pour la Faille, pour l'ARAM et Mayhem, et pour l'Arena. Le bon s'active au début de la partie, et tes réglages restent dans leur propre profil.
+- **Progression par mode** : l'ARAM, Mayhem, l'Arena et TFT ont chacun leurs chiffres et leurs bilans.
+- **TFT** : la page des compos s'ouvre toute seule quand une partie de TFT commence.
+
+## 0.14.0 · 25 décembre 2026
+
+- **Page TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats.
+- **ARAM, Mayhem et Arena** : les objets et les augments du mode s'affichent pendant la sélection.
+
+## 0.13.0 · 25 décembre 2026
+
+- **Build conseillé** : il s'affiche en grand, adapté à l'équipe adverse, avec la raison sous chaque objet qui répond à un adversaire.
+- **En partie** : ton build y est aussi.
+- **Sélection** : les runes passent au-dessus des conseils de matchup.
+
+## 0.12.0 · 25 décembre 2026
+
+- **Conseils** : un conseil contre chaque champion adverse pendant la sélection.
+- **Runes de matchup** : les runes les plus jouées face à ton adversaire direct, à importer en un clic.
+- **Page Matchups** : les runes et les objets de chaque duel, à lire avant de jouer.
+
+## 0.11.0 · 25 décembre 2026
+
+- **Winrate du matchup** : pendant la sélection, tu vois le winrate de ton champion face à ton adversaire direct.
+- **Build adapté** : la réponse à l'équipe adverse, comme un anti-soin contre Aatrox, est placée dans l'ordre d'achat.
+
+## 0.10.0 · 25 décembre 2026
+
+- **Timers des sorts** : le sort d'un adversaire clignote quand il est revenu.
+- **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire.
+- **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct.
+- **Notes de matchup** : écris tes notes contre un champion, l'app te les rappelle quand tu le croises.
+- **Mises à jour automatiques** : l'app installe les nouvelles versions toute seule.
