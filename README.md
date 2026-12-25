@@ -1,1 +1,53 @@
-# modeur-LoL-manager-
+# ModeurLolManager
+
+Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
+
+<!-- version -->
+La première version à télécharger ici arrive bientôt.
+<!-- /version -->
+
+![Accueil de l'app](captures/accueil.png)
+
+## Ce que fait l'app
+
+- **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur.
+- **Sélection des champions** : choix et bannissements, tes meilleurs champions encore libres, et import des runes, des sorts et du build d'objets.
+- **En partie** : pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
+- **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
+- **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, et l'app compte le temps qui reste.
+- **Apparence** : couleurs, taille, opacité et raccourcis au choix.
+
+![Une partie et l'overlay, avec des joueurs fictifs](captures/partie-et-overlay.png)
+
+Les images montrent des joueurs et des icônes fictifs.
+
+## Installer
+
+1. Télécharge le zip, puis fais un clic droit dessus et choisis « Extraire tout ». Mets le dossier à un endroit où il restera, par exemple dans tes documents.
+2. Dans LoL, choisis le mode d'affichage **Sans bordure**.
+3. Ouvre le client LoL, puis lance `modeur-lol-manager.exe`.
+
+L'app n'est pas signée, donc Windows peut afficher un écran bleu. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
+
+Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Réglages > Mises à jour**.
+
+## Raccourcis
+
+| Touche | Effet |
+|---|---|
+| `F7` | Masque ou réaffiche tout l'overlay |
+| `F8` | Lance ou annule le timer sous ta souris |
+| `F9` | Affiche ou masque les panneaux de début de partie |
+| `F10` | Déplace les panneaux à l'écran |
+
+## Ce qu'elle ne fait pas
+
+- Elle n'injecte rien dans le jeu et ne lit pas sa mémoire.
+- Elle ne joue pas à ta place et ne détecte pas les sorts adverses : c'est toujours toi qui lances un timer.
+- Elle n'affiche rien sur un joueur qui masque son nom.
+
+Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les statistiques d'objets viennent d'[OP.GG](https://op.gg).
+
+---
+
+ModeurLolManager isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
