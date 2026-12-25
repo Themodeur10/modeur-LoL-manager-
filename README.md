@@ -3,7 +3,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.12.0 pour Windows](ModeurLolManager-0.12.0-windows.zip?raw=true)**
+**[Télécharger la version 0.13.0 pour Windows](ModeurLolManager-0.13.0-windows.zip?raw=true)**
 <!-- /version -->
 
 ![Accueil de l'app](captures/accueil.png)
@@ -13,11 +13,11 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur.
 - **Sélection des champions** :
   - le winrate de ton champion face à ton adversaire direct probable ;
+  - un build conseillé qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox, à importer en un clic ;
+  - les runes les plus jouées face à ton adversaire direct, à importer aussi ;
   - un conseil contre chaque champion adverse ;
-  - les runes les plus jouées face à ton adversaire direct, à importer en un clic ;
-  - un ordre d'achat qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox ;
   - tes meilleurs champions encore libres.
-- **En partie** : pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
+- **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
 - **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ta courbe de LP et des objectifs à te fixer.
 - **Matchups** : prépare un duel avant de jouer, avec un conseil, les runes et les objets. Tes propres notes te sont rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
@@ -25,7 +25,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix.
 
-![Sélection des champions, avec le winrate et les conseils](captures/selection.png)
+![Sélection des champions, avec le winrate et le build conseillé](captures/selection.png)
 
 ![Réglage des panneaux de l'overlay](captures/overlays.png)
 
