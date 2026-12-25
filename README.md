@@ -3,7 +3,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-La première version à télécharger ici arrive bientôt.
+**[Télécharger la version 0.10.0 pour Windows](ModeurLolManager-0.10.0-windows.zip?raw=true)**
 <!-- /version -->
 
 ![Accueil de l'app](captures/accueil.png)
@@ -13,8 +13,10 @@ La première version à télécharger ici arrive bientôt.
 - **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur.
 - **Sélection des champions** : choix et bannissements, tes meilleurs champions encore libres, et import des runes, des sorts et du build d'objets.
 - **En partie** : pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
+- **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ta courbe de LP et des objectifs à te fixer.
+- **Notes de matchup** : tes propres notes contre un champion, rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
-- **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, et l'app compte le temps qui reste.
+- **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix.
 
 ![Une partie et l'overlay, avec des joueurs fictifs](captures/partie-et-overlay.png)
@@ -46,7 +48,7 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 - Elle ne joue pas à ta place et ne détecte pas les sorts adverses : c'est toujours toi qui lances un timer.
 - Elle n'affiche rien sur un joueur qui masque son nom.
 
-Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les statistiques d'objets viennent d'[OP.GG](https://op.gg).
+Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les statistiques d'objets viennent d'[OP.GG](https://op.gg), seulement si tu les actives au premier lancement.
 
 ---
 
