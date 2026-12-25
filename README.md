@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.20.0 pour Windows](ModeurLolManager-0.20.0-windows.zip?raw=true)**
+**[Télécharger la version 0.21.0 pour Windows](ModeurLolManager-0.21.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -22,6 +22,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
   - un conseil contre chaque champion adverse ;
   - les champions de tes pools, avec leur winrate contre ton vis-à-vis et celui, estimé, de ton équipe selon les champions déjà choisis des deux côtés. L'app conseille le premier, tu choisis. Si l'app se trompe d'adversaire, tu la corriges en un clic.
 - **Mes pools** : autant de pools de 6 champions que tu veux, à activer ou à couper, avec le winrate global de chacun.
+- **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe.
 - **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
@@ -42,11 +43,15 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 
 ![Sélection des champions, avec le winrate et le build conseillé](captures/selection.png)
 
+![Création d'une page de runes](captures/mes-runes.png)
+
+![Choix des objets d'un build](captures/mes-objets.png)
+
 ![Compos TFT du moment](captures/tft.png)
 
 ![Réglage des panneaux de l'overlay](captures/overlays.png)
 
-Les joueurs sont fictifs. Leurs icônes aussi, sauf sur la page TFT.
+Les joueurs sont fictifs. Leurs icônes aussi, sauf sur les pages TFT et Mes builds.
 
 ## Installer
 

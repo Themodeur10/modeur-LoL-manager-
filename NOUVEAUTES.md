@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.21.0 · 25 décembre 2026
+
+- **Mes builds** : crée tes propres runes et tes propres objets pour chaque champion, puis importe-les dans LoL en un clic. Tu les retrouves pendant la sélection, et tes objets passent avant le build conseillé au verrouillage.
+
 ## 0.20.0 · 25 décembre 2026
 
 - **Mes pools** : un nouvel onglet pour créer autant de pools que tu veux, de 6 champions au plus, et les activer ou les couper. Le winrate global de chaque champion s'affiche.
