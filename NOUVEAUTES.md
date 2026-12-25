@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.18.0 · 25 décembre 2026
+
+- **Champion conseillé** : pendant la sélection, l'app estime le winrate de chaque champion de ton pool selon ton vis-à-vis, tes alliés et les autres adversaires déjà choisis. Le choix reste le tien.
+
 ## 0.17.0 · 25 décembre 2026
 
 - **Pool de champions** : enregistre tes champions à chaque poste. Pendant la sélection, l'app compare leurs winrates face à ton vis-à-vis.

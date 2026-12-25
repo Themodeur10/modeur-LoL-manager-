@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.17.0 pour Windows](ModeurLolManager-0.17.0-windows.zip?raw=true)**
+**[Télécharger la version 0.18.0 pour Windows](ModeurLolManager-0.18.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -20,7 +20,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
   - un build conseillé qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox, à importer en un clic ;
   - les runes les plus jouées face à ton adversaire direct, à importer aussi ;
   - un conseil contre chaque champion adverse ;
-  - ton pool de champions, classé par winrate face à ton vis-à-vis. Si l'app se trompe d'adversaire, tu la corriges en un clic.
+  - ton pool de champions, avec un winrate estimé selon ton vis-à-vis et les champions déjà choisis des deux équipes. L'app conseille le premier, tu choisis. Si l'app se trompe d'adversaire, tu la corriges en un clic.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe.
 - **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
@@ -35,7 +35,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 
 ![Accueil avec le thème de Noël](captures/noel.png)
 
-![Pool de champions, classé face au vis-à-vis](captures/pool.png)
+![Pool de champions, avec le winrate estimé de chacun](captures/pool.png)
 
 ![Sélection des champions, avec le winrate et le build conseillé](captures/selection.png)
 
