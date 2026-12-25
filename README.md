@@ -13,7 +13,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur.
 - **Sélection des champions** : choix et bannissements, tes meilleurs champions encore libres, et import des runes, des sorts et du build d'objets.
 - **En partie** : pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
-- **Sélection des champions** : le winrate de ton champion face à ton adversaire direct probable, et un ordre d'achat qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox.
+- **Matchup et build** : le winrate de ton champion face à ton adversaire direct probable, et un ordre d'achat qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox.
 - **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ta courbe de LP et des objectifs à te fixer.
 - **Notes de matchup** : tes propres notes contre un champion, rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
