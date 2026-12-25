@@ -1,7 +1,9 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "notes": [
-    "Page TFT : les compos du moment, leurs objets et leurs synergies",
-    "Builds et augments pour l'ARAM, Mayhem et l'Arena"
+    "Thème de Noël, avec chaque décoration au choix dans Réglages > Apparence",
+    "Préréglages d'overlay en un clic pour la Faille, l'ARAM, Mayhem et l'Arena",
+    "Progression et bilan séparés pour l'ARAM, Mayhem, l'Arena et TFT",
+    "La page TFT s'ouvre au début d'une partie de TFT"
   ]
 }
