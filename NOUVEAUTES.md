@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.25.0 · 25 décembre 2026
+
+- **Courbe d'or** : le bilan d'après-match montre ton or minute par minute face à ton adversaire direct, et l'écart entre les deux équipes.
+
 ## 0.24.0 · 25 décembre 2026
 
 - **Téléportation de quête** : dans le panneau Adversaires, sa case est toujours là pour l'adversaire du haut qui n'a pas pris la Téléportation, et un clic lance son compteur de 6:30, que la quête soit finie ou non.

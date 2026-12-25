@@ -1,8 +1,6 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "notes": [
-    "Téléportation de quête : dans le panneau Adversaires, sa case est toujours là pour l'adversaire du haut qui n'a pas pris la Téléportation, et un clic lance son compteur de 6:30, que la quête soit finie ou non.",
-    "Quête finie avec Téléportation : clique sur le délai en couleur à côté du sort pour lancer le compteur réduit de 30 secondes. Un clic sur le sort lance le délai habituel.",
-    "Bouton retour : la flèche à gauche de la recherche ramène à la page d'avant, là où tu en étais, avec les parties encore dépliées. Le bouton de côté de la souris et Alt + flèche gauche marchent aussi."
+    "Courbe d'or : le bilan d'après-match montre ton or minute par minute face à ton adversaire direct, et l'écart entre les deux équipes."
   ]
 }
