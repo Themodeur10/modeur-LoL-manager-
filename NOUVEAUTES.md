@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.20.0 · 25 décembre 2026
+
+- **Mes pools** : un nouvel onglet pour créer autant de pools que tu veux, de 6 champions au plus, et les activer ou les couper. Le winrate global de chaque champion s'affiche.
+- **Winrate de l'équipe** : pendant la sélection, l'estimation compte tous les champions déjà choisis des deux côtés. Le winrate contre ton vis-à-vis s'affiche aussi en grand.
+- **Correction** : un long message d'erreur ne déborde plus de la page, et le bouton « Réessayer » reste visible.
+
 ## 0.19.0 · 25 décembre 2026
 
 - **Progression par file** : solo/duo, flex, draft normale, ARAM, ARAM Mayhem, Arena et TFT ont chacun leurs chiffres et leurs objectifs. Les LP de solo/duo et de flex sont séparés.
