@@ -3,7 +3,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.13.0 pour Windows](ModeurLolManager-0.13.0-windows.zip?raw=true)**
+**[Télécharger la version 0.14.0 pour Windows](ModeurLolManager-0.14.0-windows.zip?raw=true)**
 <!-- /version -->
 
 ![Accueil de l'app](captures/accueil.png)
@@ -17,6 +17,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
   - les runes les plus jouées face à ton adversaire direct, à importer aussi ;
   - un conseil contre chaque champion adverse ;
   - tes meilleurs champions encore libres.
+- **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe.
+- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
 - **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ta courbe de LP et des objectifs à te fixer.
 - **Matchups** : prépare un duel avant de jouer, avec un conseil, les runes et les objets. Tes propres notes te sont rappelées en sélection et en partie.
@@ -27,9 +29,11 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 
 ![Sélection des champions, avec le winrate et le build conseillé](captures/selection.png)
 
+![Compos TFT du moment](captures/tft.png)
+
 ![Réglage des panneaux de l'overlay](captures/overlays.png)
 
-Les images montrent des joueurs et des icônes fictifs.
+Les joueurs sont fictifs. Leurs icônes aussi, sauf sur la page TFT.
 
 ## Installer
 
@@ -57,7 +61,7 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 - Elle ne joue pas à ta place et ne détecte pas les sorts adverses : c'est toujours toi qui lances un timer.
 - Elle n'affiche rien sur un joueur qui masque son nom.
 
-Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les winrates de matchup, les runes face à un adversaire et les statistiques d'objets viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des noms de champions et un poste, jamais ton nom.
+Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les winrates de matchup, les runes face à un adversaire, les statistiques d'objets, les augments de Mayhem et les compos TFT viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des champions, un poste et un mode, jamais ton nom.
 
 ---
 

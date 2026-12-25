@@ -1,8 +1,7 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "notes": [
-    "Build conseillé en grand, adapté à l'équipe adverse, avec la raison sous chaque objet",
-    "Build aussi sur la page En partie",
-    "Runes placées au-dessus des conseils de matchup"
+    "Page TFT : les compos du moment, leurs objets et leurs synergies",
+    "Builds et augments pour l'ARAM, Mayhem et l'Arena"
   ]
 }
