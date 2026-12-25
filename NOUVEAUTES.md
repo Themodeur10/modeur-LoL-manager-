@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.19.0 · 25 décembre 2026
+
+- **Progression par file** : solo/duo, flex, draft normale, ARAM, ARAM Mayhem, Arena et TFT ont chacun leurs chiffres et leurs objectifs. Les LP de solo/duo et de flex sont séparés.
+
 ## 0.18.0 · 25 décembre 2026
 
 - **Champion conseillé** : pendant la sélection, l'app estime le winrate de chaque champion de ton pool selon ton vis-à-vis, tes alliés et les autres adversaires déjà choisis. Le choix reste le tien.

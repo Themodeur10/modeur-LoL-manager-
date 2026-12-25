@@ -1,6 +1,6 @@
 {
-  "version": "0.18.0",
+  "version": "0.19.0",
   "notes": [
-    "Champion conseillé : pendant la sélection, l'app estime le winrate de chaque champion de ton pool selon ton vis-à-vis, tes alliés et les autres adversaires déjà choisis. Le choix reste le tien."
+    "Progression par file : solo/duo, flex, draft normale, ARAM, ARAM Mayhem, Arena et TFT ont chacun leurs chiffres et leurs objectifs. Les LP de solo/duo et de flex sont séparés."
   ]
 }
