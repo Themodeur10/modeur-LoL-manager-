@@ -11,16 +11,23 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 ## Ce que fait l'app
 
 - **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur.
-- **Sélection des champions** : choix et bannissements, tes meilleurs champions encore libres, et import des runes, des sorts et du build d'objets.
+- **Sélection des champions** :
+  - le winrate de ton champion face à ton adversaire direct probable ;
+  - un conseil contre chaque champion adverse ;
+  - les runes les plus jouées face à ton adversaire direct, à importer en un clic ;
+  - un ordre d'achat qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox ;
+  - tes meilleurs champions encore libres.
 - **En partie** : pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
-- **Matchup et build** : le winrate de ton champion face à ton adversaire direct probable, et un ordre d'achat qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox.
 - **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ta courbe de LP et des objectifs à te fixer.
-- **Notes et conseils de matchup** : un conseil contre chaque champion, les runes les plus jouées face à lui, et tes propres notes, rappelées en sélection et en partie.
+- **Matchups** : prépare un duel avant de jouer, avec un conseil, les runes et les objets. Tes propres notes te sont rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
-- **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste.
+- **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu.
+- **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix.
 
-![Une partie et l'overlay, avec des joueurs fictifs](captures/partie-et-overlay.png)
+![Sélection des champions, avec le winrate et les conseils](captures/selection.png)
+
+![Réglage des panneaux de l'overlay](captures/overlays.png)
 
 Les images montrent des joueurs et des icônes fictifs.
 
@@ -29,6 +36,7 @@ Les images montrent des joueurs et des icônes fictifs.
 1. Télécharge le zip, puis fais un clic droit dessus et choisis « Extraire tout ». Mets le dossier à un endroit où il restera, par exemple dans tes documents.
 2. Dans LoL, choisis le mode d'affichage **Sans bordure**.
 3. Ouvre le client LoL, puis lance `modeur-lol-manager.exe`.
+4. Pour cliquer sur les sorts dans le tableau des scores, cale-le en trois clics : **Overlays > Adversaires > Caler le tableau**, une fois contre chaque équipe.
 
 L'app n'est pas signée, donc Windows peut afficher un écran bleu. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
 
@@ -49,7 +57,7 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 - Elle ne joue pas à ta place et ne détecte pas les sorts adverses : c'est toujours toi qui lances un timer.
 - Elle n'affiche rien sur un joueur qui masque son nom.
 
-Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les statistiques d'objets viennent d'[OP.GG](https://op.gg), seulement si tu les actives au premier lancement.
+Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les winrates de matchup, les runes face à un adversaire et les statistiques d'objets viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des noms de champions et un poste, jamais ton nom.
 
 ---
 
