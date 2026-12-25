@@ -2,6 +2,14 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.23.0 · 25 décembre 2026
+
+- **Un overlay par mode** : en haut de la page Overlays, choisis Draft, ARAM, Mayhem ou Arena et modifie ses panneaux, leurs places et leurs options. Les autres modes ne bougent pas.
+- **Tout seul en partie** : l'overlay du mode s'affiche au début de la partie. Au premier clic sur un mode, chacun reçoit une copie de ton overlay actuel, donc rien ne change avant que tu y touches.
+- **Mayhem à part** : il ne partage plus son overlay avec l'ARAM.
+- **Panneaux conseillés** : un bouton met les panneaux utiles au mode choisi, et « Annuler » revient en arrière.
+- **Retour du poro de Noël** : il revient dans le menu, avec d'autres petits poros. Tu peux les couper dans Réglages.
+
 ## 0.22.0 · 25 décembre 2026
 
 - **Ton pool en premier** : il s'affiche en haut de la sélection dès le début, même dans une partie personnalisée que l'app ne reconnaissait pas.

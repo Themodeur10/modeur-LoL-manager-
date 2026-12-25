@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.22.0 pour Windows](ModeurLolManager-0.22.0-windows.zip?raw=true)**
+**[Télécharger la version 0.23.0 pour Windows](ModeurLolManager-0.23.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -29,7 +29,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ta courbe de LP et des objectifs à te fixer. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
 - **Matchups** : prépare un duel avant de jouer, avec un conseil, les runes et les objets. Tes propres notes te sont rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
-- **Préréglages** : un clic prépare l'overlay pour la Faille, l'ARAM et Mayhem, et l'Arena. Le bon s'active au début de la partie.
+- **Un overlay par mode** : choisis Draft, ARAM, Mayhem ou Arena en haut de la page Overlays et modifie-le sans toucher aux autres. Il s'affiche tout seul dans ce mode.
+- **Préréglages** : un clic prépare l'overlay pour la Faille, l'ARAM, Mayhem et l'Arena. Le bon s'active au début de la partie.
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix.
