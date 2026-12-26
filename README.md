@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.42.1 pour Windows](ModeurLolManager-0.42.1-windows.zip?raw=true)**
+**[Télécharger la version 0.42.2 pour Windows](ModeurLolManager-0.42.2-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)

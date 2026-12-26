@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.42.2 · 26 décembre 2026
+
+- **Mises à jour plus rapides** : l'app cherche toutes les heures et prend toujours la dernière version, même si une autre attendait déjà le redémarrage.
+
 ## 0.42.1 · 26 décembre 2026
 
 - **Carte de la Faille corrigée** : la rivière s'arrête de chaque côté de la mid, et les murs suivent mieux la vraie carte. Elle change dans le coaching et dans le bilan d'après-match.
