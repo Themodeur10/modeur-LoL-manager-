@@ -2,6 +2,15 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.29.0 · 26 décembre 2026
+
+- **Un grand poro par thème** : chaque événement a son poro costumé dans le menu, à la place du poro de Noël.
+- **Décors de LoL** : chaque paysage reçoit des personnages et des objets inspirés du jeu.
+- **Un logo par thème** : il change dans le menu et sur l'icône de la fenêtre, puis redevient normal après l'événement.
+- **Bonne fête** : une grande phrase t'accueille sur la page d'accueil pendant chaque événement. Elle se coupe dans Réglages > Apparence.
+- **Plus de guirlandes** : elles sont retirées de tous les thèmes.
+- **Halloween** : une surprise t'attend.
+
 ## 0.28.0 · 26 décembre 2026
 
 - **12 thèmes d'événements** : Nouvel An, Nouvel An lunaire, Saint-Valentin, Saint-Patrick, 1er avril, Pâques, 14 Juillet, été, Worlds, Halloween, anniversaire de LoL et Noël. Chacun a ses couleurs, son décor et son poro.

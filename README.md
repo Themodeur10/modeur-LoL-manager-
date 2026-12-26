@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.28.0 pour Windows](ModeurLolManager-0.28.0-windows.zip?raw=true)**
+**[Télécharger la version 0.29.0 pour Windows](ModeurLolManager-0.29.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -35,7 +35,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu. La Téléportation que la quête donne au joueur du haut a aussi son compteur.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix. La barre de titre prend les couleurs de l'app.
-- **12 thèmes d'événements** : Nouvel An, Nouvel An lunaire, Saint-Valentin, Saint-Patrick, 1er avril, Pâques, 14 Juillet, été, Worlds, Halloween, anniversaire de LoL et Noël. Chacun arrive et s'en va tout seul à ses dates. Le thème et chaque décoration se coupent dans les réglages.
+- **12 thèmes d'événements** : Nouvel An, Nouvel An lunaire, Saint-Valentin, Saint-Patrick, 1er avril, Pâques, 14 Juillet, été, Worlds, Halloween, anniversaire de LoL et Noël. Chacun arrive et s'en va tout seul à ses dates, avec ses couleurs, son logo, son poro costumé, un décor inspiré de LoL et une phrase de fête sur l'accueil. Le thème et chaque décoration se coupent dans les réglages.
 
 ![Accueil avec le thème de Noël](captures/noel.png)
 
