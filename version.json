@@ -1,6 +1,8 @@
 {
-  "version": "0.27.1",
+  "version": "0.28.0",
   "notes": [
-    "Barre de titre plus légère : le nom et le logo n'apparaissent plus tout en haut de la fenêtre. Ils restent dans le menu, juste en dessous."
+    "12 thèmes d'événements : Nouvel An, Nouvel An lunaire, Saint-Valentin, Saint-Patrick, 1er avril, Pâques, 14 Juillet, été, Worlds, Halloween, anniversaire de LoL et Noël. Chacun a ses couleurs, son décor et son poro.",
+    "Tout seuls : chaque thème s'allume et s'éteint à ses dates, sans rien faire. Le Nouvel An arrive le 31 décembre.",
+    "Au choix : pendant un événement, coupe son thème ou une seule de ses décorations dans Réglages > Apparence. Tes choix pour Noël sont gardés."
   ]
 }

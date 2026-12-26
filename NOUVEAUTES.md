@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.28.0 · 26 décembre 2026
+
+- **12 thèmes d'événements** : Nouvel An, Nouvel An lunaire, Saint-Valentin, Saint-Patrick, 1er avril, Pâques, 14 Juillet, été, Worlds, Halloween, anniversaire de LoL et Noël. Chacun a ses couleurs, son décor et son poro.
+- **Tout seuls** : chaque thème s'allume et s'éteint à ses dates, sans rien faire. Le Nouvel An arrive le 31 décembre.
+- **Au choix** : pendant un événement, coupe son thème ou une seule de ses décorations dans Réglages > Apparence. Tes choix pour Noël sont gardés.
+
 ## 0.27.1 · 26 décembre 2026
 
 - **Barre de titre plus légère** : le nom et le logo n'apparaissent plus tout en haut de la fenêtre. Ils restent dans le menu, juste en dessous.
