@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.29.1 · 26 décembre 2026
+
+- **Correction** : la 0.29.0 avait été publiée avec un fichier d'essai. Cette version le remplace, et rien ne change à l'écran.
+
 ## 0.29.0 · 26 décembre 2026
 
 - **Un grand poro par thème** : chaque événement a son poro costumé dans le menu, à la place du poro de Noël.
