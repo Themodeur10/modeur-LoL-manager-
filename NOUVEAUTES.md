@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.34.0 · 26 décembre 2026
+
+- **Ouverture avec du son** : l'animation d'ouverture a maintenant son effet sonore, différent pour chaque fête. La musique du thème commence juste après.
+- **Bouton du son** : il est plus grand, en couleur et avec son texte, en haut à droite de l'accueil. Un clic coupe la musique et les effets, un autre les remet.
+
 ## 0.33.0 · 26 décembre 2026
 
 - **Ouverture de fête** : quand un thème de saison arrive, l'app s'ouvre sur une petite animation. Un clic ou Échap la passe. Dans Réglages > Apparence, choisis une fois, à chaque lancement ou jamais, et « Revoir » la rejoue.
