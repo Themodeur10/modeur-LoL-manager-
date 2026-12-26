@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.40.0 pour Windows](ModeurLolManager-0.40.0-windows.zip?raw=true)**
+**[Télécharger la version 0.41.0 pour Windows](ModeurLolManager-0.41.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -35,7 +35,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Préréglages** : un clic prépare l'overlay pour la Faille, l'ARAM, Mayhem et l'Arena. Le bon s'active au début de la partie.
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu. La Téléportation que la quête donne au joueur du haut a aussi son compteur.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
-- **Coaching** : un tableau à dessiner par-dessus ton écran, transparent, blanc ou noir, ou la carte de la Faille avec des jetons à glisser : champions, dragons, baron, camps, sbires et tours. Les raccourcis habituels marchent pendant le dessin, comme `Ctrl + Z` pour annuler.
+- **Coaching** : un tableau à dessiner par-dessus ton écran, transparent, blanc ou noir, ou la carte de la Faille avec des jetons à glisser : champions, dragons, baron, camps, sbires et tours. Les raccourcis habituels marchent pendant le dessin, comme `Ctrl + Z` pour annuler. Un cadre ou `Ctrl` + clic prend plusieurs jetons, et un clic droit règle leur taille.
 - **Enregistreur** : allume-le dans la page Vidéos et il filme tes parties tout seul, avec le son du jeu et jamais ton micro. `F6` garde les 30 dernières secondes, et tes éliminations sont clippées toutes seules. Tu choisis le dossier, la qualité et la place maximale. Tes vidéos restent sur ton PC.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix. La barre de titre prend les couleurs de l'app.
 - **Thème de saison** : il arrive et s'en va à ses dates, sans avoir à relancer l'app. Il s'ouvre sur une petite animation sonore et joue une musique douce, que le bouton du son de l'accueil coupe. Tes couleurs passent devant les siennes si tu en choisis, et il se coupe dans les réglages.
@@ -82,7 +82,7 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | `F8` | Lance ou annule le timer sous ta souris |
 | `F9` | Affiche ou masque les panneaux de début de partie |
 | `F10` | Déplace les panneaux à l'écran |
-| `F11` | Ouvre ou ferme le tableau de coaching |
+| `F11` | Ouvre ou ferme le tableau de coaching. `Échap` le ferme aussi |
 
 ## Calendrier des thèmes de saison
 

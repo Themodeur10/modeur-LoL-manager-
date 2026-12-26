@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.41.0 · 26 décembre 2026
+
+- **Plusieurs jetons d'un coup** : dans le coaching, prends-les avec un cadre ou Ctrl + clic, puis déplace-les ou supprime-les. Un clic droit règle leur taille avec un curseur.
+- **Tableau plus rapide à fermer** : Échap le ferme, et la corbeille de la barre supprime le tableau ouvert. Annuler le fait revenir.
+
 ## 0.40.0 · 26 décembre 2026
 
 - **Raccourcis du coaching** : pendant que tu dessines, Ctrl + Z annule et Ctrl + Y rétablit. Suppr efface l'élément choisi, Ctrl + C et Ctrl + V le copient.
