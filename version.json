@@ -1,8 +1,6 @@
 {
-  "version": "0.27.0",
+  "version": "0.27.1",
   "notes": [
-    "Nouveau nom dessiné : le nom de l'app a son propre dessin en haut du menu, avec une version enneigée et ses guirlandes pendant le thème de Noël.",
-    "Barre de titre aux couleurs de l'app : la barre blanche de Windows laisse la place à une barre dessinée par l'app, avec le même nom. Tu déplaces, agrandis, réduis et fermes la fenêtre comme avant.",
-    "Thème de saison à l'heure : il arrive et s'en va à ses dates, sans avoir à relancer l'app."
+    "Barre de titre plus légère : le nom et le logo n'apparaissent plus tout en haut de la fenêtre. Ils restent dans le menu, juste en dessous."
   ]
 }

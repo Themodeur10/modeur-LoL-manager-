@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.27.1 · 26 décembre 2026
+
+- **Barre de titre plus légère** : le nom et le logo n'apparaissent plus tout en haut de la fenêtre. Ils restent dans le menu, juste en dessous.
+
 ## 0.27.0 · 26 décembre 2026
 
 - **Nouveau nom dessiné** : le nom de l'app a son propre dessin en haut du menu, avec une version enneigée et ses guirlandes pendant le thème de Noël.
