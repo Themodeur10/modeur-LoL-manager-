@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.31.0 · 26 décembre 2026
+
+- **Thème de saison** : le nom de l'app suit aussi le thème du moment. Il arrive et s'en va à ses dates, sans avoir à relancer l'app.
+
 ## 0.30.1 · 26 décembre 2026
 
 - **Thème de saison** : il arrive et s'en va à ses dates, sans avoir à relancer l'app.
