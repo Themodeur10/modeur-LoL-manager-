@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.47.0 · 26 décembre 2026
+
+- **Le client LoL suffit pour tout** : l'app y lit aussi tes stats TFT. Elle ne suit plus le client TFT, et ne demande plus de compte ni de clé Riot à l'accueil.
+- **Un choix League of Legends / TFT** : en haut de l'accueil et de la Progression, il passe de l'un à l'autre et reste en place à la prochaine ouverture.
+- **Progression TFT** : elle se met à jour après chaque partie, tant que le client LoL est ouvert.
+
 ## 0.46.0 · 26 décembre 2026
 
 - **Le client TFT compte aussi** : l'app suit le premier client ouvert, LoL ou TFT. Si les deux le sont, deux boutons, League et TFT, passent de l'un à l'autre.

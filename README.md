@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.46.0 pour Windows](ModeurLolManager-0.46.0-windows.zip?raw=true)**
+**[Télécharger la version 0.47.0 pour Windows](ModeurLolManager-0.47.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -15,7 +15,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 ## Ce que fait l'app
 
 - **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur. Un choix TFT montre ses rangs, sa place moyenne, son top 4, ses champions préférés et ses parties, avec leurs plateaux.
-- **Clients LoL et TFT** : l'app suit le premier client ouvert. Avec TFT, l'accueil et la progression montrent ton rang, tes parties et tes champions TFT. Si les deux sont ouverts, deux boutons passent de l'un à l'autre.
+- **League of Legends et TFT** : un choix en haut de l'accueil et de la progression passe de l'un à l'autre. Le client LoL suffit pour les deux.
 - **Sélection des champions** :
   - le winrate de ton champion face à ton adversaire direct probable ;
   - un build conseillé qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox, à importer en un clic ;
@@ -75,7 +75,7 @@ Les joueurs sont fictifs. Leurs icônes aussi, sauf dans le coaching et sur les 
 3. Ouvre le client LoL, puis lance `modeur-lol-manager.exe`.
 4. Pour cliquer sur les sorts dans le tableau des scores, cale-le en trois clics : **Overlays > Adversaires > Caler le tableau**, une fois contre chaque équipe.
 
-Pour tes stats TFT sans le client LoL ouvert, il faut ta propre clé Riot, valable pour TFT, à coller dans les réglages. Elle se demande sur le [site développeur de Riot](https://developer.riotgames.com/). Celle qu'il donne à la connexion dure 24 heures.
+Garde le client LoL ouvert, même pour TFT : c'est là que l'app lit tes stats.
 
 L'app n'est pas signée, donc Windows peut afficher un écran bleu. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
 
@@ -135,7 +135,7 @@ Quand le Nouvel An lunaire tombe pendant la Saint-Valentin, il garde sa veille e
 - Elle ne choisit et n'achète rien à ta place dans TFT. Le surlignage de la boutique, éteint au départ, regarde seulement l'image de ton écran quand TFT est devant. Les règles publiées par Riot pour les apps l'excluent encore : à toi de choisir si tu l'allumes.
 - Elle n'affiche rien sur un joueur qui masque son nom.
 
-Les données viennent du client LoL et de l'API du jeu, sur ton PC, ou de Riot si tu as mis ta clé. L'app ne demande rien au client TFT : elle regarde seulement s'il est ouvert. Les winrates de matchup, les runes face à un adversaire, les statistiques d'objets, les augments de Mayhem et les compos TFT viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des champions, un poste et un mode, jamais ton nom.
+Les données viennent du client LoL et de l'API du jeu, sur ton PC. L'app ne demande rien au jeu TFT : elle regarde seulement si une partie est en cours. Les winrates de matchup, les runes face à un adversaire, les statistiques d'objets, les augments de Mayhem et les compos TFT viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des champions, un poste et un mode, jamais ton nom.
 
 ---
 

@@ -1,9 +1,8 @@
 {
-  "version": "0.46.0",
+  "version": "0.47.0",
   "notes": [
-    "Le client TFT compte aussi : l'app suit le premier client ouvert, LoL ou TFT. Si les deux le sont, deux boutons, League et TFT, passent de l'un à l'autre.",
-    "Accueil et progression TFT : avec TFT, ils montrent ton rang, tes parties et tes champions TFT. Sans le client LoL ouvert, il faut une clé Riot valable pour TFT, à coller dans les Réglages.",
-    "Fiches TFT comme en jeu : illustration, vie, mana, stats et capacité, avec les nombres en couleur. Dans l'overlay, passe d'un personnage de ta compo à l'autre d'un clic.",
-    "Tous les personnages TFT : un nouvel onglet de la page TFT montre tout le set, rangé par prix. Sur cette page, clique sur n'importe quel personnage pour ouvrir sa fiche."
+    "Le client LoL suffit pour tout : l'app y lit aussi tes stats TFT. Elle ne suit plus le client TFT, et ne demande plus de compte ni de clé Riot à l'accueil.",
+    "Un choix League of Legends / TFT : en haut de l'accueil et de la Progression, il passe de l'un à l'autre et reste en place à la prochaine ouverture.",
+    "Progression TFT : elle se met à jour après chaque partie, tant que le client LoL est ouvert."
   ]
 }
