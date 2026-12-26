@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.26.0 · 26 décembre 2026
+
+- **Counters de ton pool** : pendant la sélection, chaque champion de ton pool montre ses 3 pires counters à ton poste, dès le prépick et avant les bans.
+- **Bans et picks suivis** : un counter banni ou pris par ton équipe est barré, un counter déjà en face est entouré.
+- **Au choix** : la case « Montrer les 3 pires counters » les coupe, dans Sélection ou dans Mes pools.
+
 ## 0.25.0 · 25 décembre 2026
 
 - **Courbe d'or** : le bilan d'après-match montre ton or minute par minute face à ton adversaire direct, et l'écart entre les deux équipes.
