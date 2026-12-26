@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.44.0 pour Windows](ModeurLolManager-0.44.0-windows.zip?raw=true)**
+**[Télécharger la version 0.45.0 pour Windows](ModeurLolManager-0.45.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -14,7 +14,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 
 ## Ce que fait l'app
 
-- **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur.
+- **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur. Un choix TFT montre ses rangs, sa place moyenne, son top 4, ses champions préférés et ses parties, avec leurs plateaux.
 - **Sélection des champions** :
   - le winrate de ton champion face à ton adversaire direct probable ;
   - un build conseillé qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox, à importer en un clic ;
@@ -26,13 +26,13 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Mes pools** : autant de pools de 6 champions que tu veux, un seul actif à la fois, avec le winrate global de chacun.
 - **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe. Pendant la partie, un panneau montre des augments et des objets pour ton champion : les augments les plus joués en Mayhem, un choix selon sa classe et ses objets habituels en Arena. La page Arena liste aussi tous les objets du mode, avec leur effet au survol.
-- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL. Choisis tes compos avant de jouer, et un panneau te les rappelle pendant la partie, avec leurs champions, leurs objets et leurs composants. Chaque compo se déroule en début, milieu et fin de partie, un clic sur un champion ouvre sa fiche, et une bande de portraits à poser au-dessus de la boutique rappelle qui prendre. En essai : l'app peut encadrer les champions de ta compo dans la boutique, si tu l'actives.
+- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL. Choisis tes compos avant de jouer, et un panneau te les rappelle, seulement pendant la partie, avec leurs champions, leurs objets et leurs composants. Chaque compo se déroule en début, milieu et fin de partie, un clic sur un champion ouvre sa fiche, et une bande de portraits à poser au-dessus de la boutique rappelle qui prendre. En essai : l'app peut encadrer les champions de ta compo dans la boutique, si tu l'actives.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
 - **Bilan d'après-match** : tes chiffres face à ta moyenne et à ton adversaire direct, tes courbes d'or, de CS et d'expérience avec les moments clés, ta part dans l'équipe et la carte de tes combats. Chaque partie de ton historique s'ouvre avec le même détail et compare tous les joueurs.
 - **Progression** : ta courbe de LP, des objectifs à te fixer, tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
 - **Matchups** : prépare un duel avant de jouer, avec un conseil, les runes et les objets. Tes propres notes te sont rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
-- **Un overlay par mode** : choisis Draft, ARAM, Mayhem ou Arena en haut de la page Overlays et modifie-le sans toucher aux autres. Il s'affiche tout seul dans ce mode.
+- **Un overlay par mode** : coche Draft, ARAM, Mayhem, Arena ou TFT en haut de la page Overlays, et place ses panneaux où tu veux. En cocher un décoche les autres, et celui de ta partie se coche tout seul.
 - **Préréglages** : un clic prépare l'overlay pour la Faille, l'ARAM, Mayhem et l'Arena. Le bon s'active au début de la partie.
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu. La Téléportation que la quête donne au joueur du haut a aussi son compteur.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.

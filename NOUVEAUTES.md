@@ -2,6 +2,14 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.45.0 · 26 décembre 2026
+
+- **Un seul overlay à la fois** : dans Overlays, une case par mode, Draft, ARAM, Mayhem, Arena et TFT. En cocher une décoche les autres, et celle de ta partie se coche toute seule.
+- **TFT avec les autres overlays** : ses réglages sont maintenant dans Overlays, case TFT. Dans Disposition, glisse son panneau et sa bande où tu veux.
+- **Overlay TFT seulement en partie** : il ne s'affiche plus quand TFT est juste ouvert. Il peut apparaître une minute après le début.
+- **Profils TFT** : sur la page Profil, choisis TFT pour voir les rangs, la place moyenne, le top 4, les champions préférés et l'historique d'un joueur, avec ses plateaux. Clique sur un joueur d'une partie pour ouvrir son profil. Si seul son plateau s'affiche, les sept autres demandent une clé Riot valable pour TFT dans les Réglages.
+- **Fiches TFT à jour** : l'app relit les prix, stats et synergies à chaque lancement, pour suivre les patchs.
+
 ## 0.44.0 · 26 décembre 2026
 
 - **Overlay TFT par étapes** : chaque compo se déroule en début, milieu et fin de partie. Ctrl + F9 passe à l'étape suivante.
