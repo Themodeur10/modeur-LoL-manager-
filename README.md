@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.38.0 pour Windows](ModeurLolManager-0.38.0-windows.zip?raw=true)**
+**[Télécharger la version 0.39.0 pour Windows](ModeurLolManager-0.39.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -22,6 +22,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
   - un conseil contre chaque champion adverse ;
   - ton pool actif en haut de la page dès le début, avec deux winrates par champion : contre ton vis-à-vis, et global selon les picks des deux équipes. L'app conseille le premier, tu choisis. Si l'app se trompe d'adversaire, tu la corriges en un clic ;
   - les 3 pires counters de chaque champion de ton pool, dès le prépick, pour savoir quoi bannir.
+- **Counter pick** : un clic droit sur un champion d'en face ouvre sa fiche. Tu y vois ses meilleurs counters avec leur winrate, s'il est fort en early, mid ou late, quoi faire avec chaque champion de ton pool, puis ses runes, l'ordre de ses compétences et son build.
 - **Mes pools** : autant de pools de 6 champions que tu veux, un seul actif à la fois, avec le winrate global de chacun.
 - **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe.
@@ -34,6 +35,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Préréglages** : un clic prépare l'overlay pour la Faille, l'ARAM, Mayhem et l'Arena. Le bon s'active au début de la partie.
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu. La Téléportation que la quête donne au joueur du haut a aussi son compteur.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
+- **Coaching** : un tableau à dessiner par-dessus ton écran, transparent, blanc ou noir, ou la carte de la Faille avec des jetons à glisser : champions, dragons, baron, camps, sbires et tours.
+- **Enregistreur** : allume-le dans la page Vidéos et il filme tes parties tout seul, avec le son du jeu et jamais ton micro. `F6` garde les 30 dernières secondes, et tes éliminations sont clippées toutes seules. Tu choisis le dossier, la qualité et la place maximale. Tes vidéos restent sur ton PC.
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix. La barre de titre prend les couleurs de l'app.
 - **Thème de saison** : il arrive et s'en va à ses dates, sans avoir à relancer l'app. Il s'ouvre sur une petite animation sonore et joue une musique douce, que le bouton du son de l'accueil coupe. Tes couleurs passent devant les siennes si tu en choisis, et il se coupe dans les réglages.
 
@@ -42,6 +45,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 ![Champions du pool pendant la sélection, avec le winrate estimé de chacun](captures/pool.png)
 
 ![Sélection des champions, avec le winrate et le build conseillé](captures/selection.png)
+
+![Fiche Counter pick d'un champion adverse](captures/counter.png)
 
 ![Création d'une page de runes](captures/mes-runes.png)
 
@@ -53,7 +58,9 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 
 ![Réglage des panneaux de l'overlay](captures/overlays.png)
 
-Les joueurs sont fictifs. Leurs icônes aussi, sauf sur les pages TFT et Mes builds.
+![Carte de coaching, avec les jetons et les dessins](captures/coaching.jpg)
+
+Les joueurs sont fictifs. Leurs icônes aussi, sauf dans le coaching et sur les pages TFT et Mes builds.
 
 ## Installer
 
@@ -70,10 +77,12 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 
 | Touche | Effet |
 |---|---|
+| `F6` | Garde les 30 dernières secondes en vidéo, si l'enregistreur est allumé |
 | `F7` | Masque ou réaffiche tout l'overlay |
 | `F8` | Lance ou annule le timer sous ta souris |
 | `F9` | Affiche ou masque les panneaux de début de partie |
 | `F10` | Déplace les panneaux à l'écran |
+| `F11` | Ouvre ou ferme le tableau de coaching |
 
 ## Calendrier des thèmes de saison
 

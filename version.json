@@ -1,7 +1,15 @@
 {
-  "version": "0.38.0",
+  "version": "0.39.0",
   "notes": [
-    "Des fêtes à la bonne année : les thèmes suivent les années tout seuls, sans mise à jour. Le Nouvel An a une nouvelle animation.",
-    "Nouvel An lunaire : son premier jour s'affiche toujours, même quand il tombe pendant la semaine de la Saint-Valentin."
+    "Counter pick : pendant la sélection, un clic droit sur un champion d'en face ouvre sa fiche. Tu la trouves aussi dans le menu.",
+    "Ses counters d'abord : les meilleurs sont en tête avec leur winrate contre lui, et ceux de ton pool sont entourés.",
+    "Ses forces : la fiche dit s'il est fort en early, mid ou late, puis montre ses runes, l'ordre de ses compétences et son build.",
+    "Ton pool contre lui : pour chacun de tes champions, son winrate, qui a l'avantage et quoi faire dans ce duel.",
+    "Tableau de coaching : F11 pose un tableau sur ton écran, transparent, blanc ou noir. Tu y dessines avec un stylo, des flèches, des formes, du texte et une gomme.",
+    "Carte de coaching : la Faille, avec des jetons à glisser : champions, dragons, baron, camps, sbires et tours. La molette zoome, et la taille des jetons se règle.",
+    "Enregistreur de parties : allume-le dans la nouvelle page Vidéos. Il filme ensuite tes parties tout seul, avec le son du jeu et jamais ton micro.",
+    "Clips : F6 garde les 30 dernières secondes, et tes éliminations sont clippées toutes seules.",
+    "Tes vidéos, ton dossier : choisis l'emplacement, la qualité et la place maximale. Au-delà de 50 Go, les plus vieilles parties entières sont supprimées, jamais les clips ni celles que tu gardes.",
+    "Le # plus simple à écrire : dans la recherche, Ctrl + Alt + 3 écrit aussi le #, comme Alt droite + 3."
   ]
 }
