@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.32.0 · 26 décembre 2026
+
+- **Tes couleurs pendant un thème** : dans Réglages > Apparence, le fond et la couleur principale marchent aussi pendant un thème de saison. Tes choix passent devant ses couleurs et ses décorations restent. « Thème » remet son fond, et la première pastille sa couleur.
+
 ## 0.31.0 · 26 décembre 2026
 
 - **Thème de saison** : le nom de l'app suit aussi le thème du moment. Il arrive et s'en va à ses dates, sans avoir à relancer l'app.
