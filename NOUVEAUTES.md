@@ -2,6 +2,13 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.42.0 · 26 décembre 2026
+
+- **Bilan plus complet** : courbes d'or, de CS et d'expérience avec tes éliminations, tes morts et les objectifs, début, milieu et fin de partie, ta part dans l'équipe et la carte de tes combats.
+- **Matchs en détail** : ouvre une partie de l'historique pour comparer tous les joueurs ou revoir son déroulé.
+- **Progression** : tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records.
+- **Counter pick en un clic** : pendant la sélection, un clic gauche sur un champion d'en face ouvre sa fiche. Un clic droit ouvre un menu avec « Voir le counter pick ».
+
 ## 0.41.0 · 26 décembre 2026
 
 - **Plusieurs jetons d'un coup** : dans le coaching, prends-les avec un cadre ou Ctrl + clic, puis déplace-les ou supprime-les. Un clic droit règle leur taille avec un curseur.

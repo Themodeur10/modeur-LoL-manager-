@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.41.0 pour Windows](ModeurLolManager-0.41.0-windows.zip?raw=true)**
+**[Télécharger la version 0.42.0 pour Windows](ModeurLolManager-0.42.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -22,13 +22,14 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
   - un conseil contre chaque champion adverse ;
   - ton pool actif en haut de la page dès le début, avec deux winrates par champion : contre ton vis-à-vis, et global selon les picks des deux équipes. L'app conseille le premier, tu choisis. Si l'app se trompe d'adversaire, tu la corriges en un clic ;
   - les 3 pires counters de chaque champion de ton pool, dès le prépick, pour savoir quoi bannir.
-- **Counter pick** : un clic droit sur un champion d'en face ouvre sa fiche. Tu y vois ses meilleurs counters avec leur winrate, s'il est fort en early, mid ou late, quoi faire avec chaque champion de ton pool, puis ses runes, l'ordre de ses compétences et son build.
+- **Counter pick** : pendant la sélection, un clic sur un champion d'en face ouvre sa fiche. Tu y vois ses meilleurs counters avec leur winrate, s'il est fort en early, mid ou late, quoi faire avec chaque champion de ton pool, puis ses runes, l'ordre de ses compétences et son build.
 - **Mes pools** : autant de pools de 6 champions que tu veux, un seul actif à la fois, avec le winrate global de chacun.
 - **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe.
 - **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
-- **Bilan et progression** : après chaque partie, tes chiffres face à ta moyenne et à ton adversaire direct, ton or minute par minute, ta courbe de LP et des objectifs à te fixer. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
+- **Bilan d'après-match** : tes chiffres face à ta moyenne et à ton adversaire direct, tes courbes d'or, de CS et d'expérience avec les moments clés, ta part dans l'équipe et la carte de tes combats. Chaque partie de ton historique s'ouvre avec le même détail et compare tous les joueurs.
+- **Progression** : ta courbe de LP, des objectifs à te fixer, tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
 - **Matchups** : prépare un duel avant de jouer, avec un conseil, les runes et les objets. Tes propres notes te sont rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
 - **Un overlay par mode** : choisis Draft, ARAM, Mayhem ou Arena en haut de la page Overlays et modifie-le sans toucher aux autres. Il s'affiche tout seul dans ce mode.
@@ -52,7 +53,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 
 ![Choix des objets d'un build](captures/mes-objets.png)
 
-![Bilan d'une partie, avec la courbe d'or](captures/bilan.png)
+![Bilan d'une partie, avec les courbes et les moments clés](captures/bilan.png)
 
 ![Compos TFT du moment](captures/tft.png)
 
