@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.37.0 · 26 décembre 2026
+
+- **Des décors plus vivants** : le ciel de plusieurs fêtes s'anime, et les sols ont plus de profondeur.
+
 ## 0.36.0 · 26 décembre 2026
 
 - **Un décor propre à chaque fête** : chaque thème de saison a maintenant sa scène à lui, avec ses personnages qui bougent.
