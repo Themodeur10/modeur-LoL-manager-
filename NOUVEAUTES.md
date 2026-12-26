@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.33.0 · 26 décembre 2026
+
+- **Ouverture de fête** : quand un thème de saison arrive, l'app s'ouvre sur une petite animation. Un clic ou Échap la passe. Dans Réglages > Apparence, choisis une fois, à chaque lancement ou jamais, et « Revoir » la rejoue.
+- **Musique de fête** : chaque thème a son petit air, à volume doux. Le haut-parleur en haut à droite de l'accueil le coupe, et le volume se règle dans Réglages > Apparence. La musique s'arrête pendant tes sélections et tes parties, et quand une autre fenêtre est devant.
+
 ## 0.32.0 · 26 décembre 2026
 
 - **Tes couleurs pendant un thème** : dans Réglages > Apparence, le fond et la couleur principale marchent aussi pendant un thème de saison. Tes choix passent devant ses couleurs et ses décorations restent. « Thème » remet son fond, et la première pastille sa couleur.
