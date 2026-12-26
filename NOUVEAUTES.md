@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.27.0 · 26 décembre 2026
+
+- **Nouveau nom dessiné** : le nom de l'app a son propre dessin en haut du menu, avec une version enneigée et ses guirlandes pendant le thème de Noël.
+- **Barre de titre aux couleurs de l'app** : la barre blanche de Windows laisse la place à une barre dessinée par l'app, avec le même nom. Tu déplaces, agrandis, réduis et fermes la fenêtre comme avant.
+- **Thème de saison à l'heure** : il arrive et s'en va à ses dates, sans avoir à relancer l'app.
+
 ## 0.26.0 · 26 décembre 2026
 
 - **Counters de ton pool** : pendant la sélection, chaque champion de ton pool montre ses 3 pires counters à ton poste, dès le prépick et avant les bans.

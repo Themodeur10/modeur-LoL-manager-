@@ -1,8 +1,8 @@
 {
-  "version": "0.26.0",
+  "version": "0.27.0",
   "notes": [
-    "Counters de ton pool : pendant la sélection, chaque champion de ton pool montre ses 3 pires counters à ton poste, dès le prépick et avant les bans.",
-    "Bans et picks suivis : un counter banni ou pris par ton équipe est barré, un counter déjà en face est entouré.",
-    "Au choix : la case « Montrer les 3 pires counters » les coupe, dans Sélection ou dans Mes pools."
+    "Nouveau nom dessiné : le nom de l'app a son propre dessin en haut du menu, avec une version enneigée et ses guirlandes pendant le thème de Noël.",
+    "Barre de titre aux couleurs de l'app : la barre blanche de Windows laisse la place à une barre dessinée par l'app, avec le même nom. Tu déplaces, agrandis, réduis et fermes la fenêtre comme avant.",
+    "Thème de saison à l'heure : il arrive et s'en va à ses dates, sans avoir à relancer l'app."
   ]
 }

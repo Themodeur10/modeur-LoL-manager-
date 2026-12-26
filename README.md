@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.26.0 pour Windows](ModeurLolManager-0.26.0-windows.zip?raw=true)**
+**[Télécharger la version 0.27.0 pour Windows](ModeurLolManager-0.27.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -34,8 +34,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Préréglages** : un clic prépare l'overlay pour la Faille, l'ARAM, Mayhem et l'Arena. Le bon s'active au début de la partie.
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu. La Téléportation que la quête donne au joueur du haut a aussi son compteur.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
-- **Apparence** : couleurs, taille, opacité et raccourcis au choix.
-- **Thème de Noël** : du 1er décembre au 6 janvier, avec la neige, la guirlande, le village et le poro. Chaque décoration s'active ou se coupe dans les réglages.
+- **Apparence** : couleurs, taille, opacité et raccourcis au choix. La barre de titre prend les couleurs de l'app.
+- **Thème de Noël** : du 1er décembre au 6 janvier, avec la neige, la guirlande, le village, le poro et le nom de l'app enneigé. Il arrive et s'en va tout seul. Chaque décoration s'active ou se coupe dans les réglages.
 
 ![Accueil avec le thème de Noël](captures/noel.png)
 
