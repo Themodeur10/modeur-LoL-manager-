@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.38.0 · 26 décembre 2026
+
+- **Des fêtes à la bonne année** : les thèmes suivent les années tout seuls, sans mise à jour. Le Nouvel An a une nouvelle animation.
+- **Nouvel An lunaire** : son premier jour s'affiche toujours, même quand il tombe pendant la semaine de la Saint-Valentin.
+
 ## 0.37.0 · 26 décembre 2026
 
 - **Des décors plus vivants** : le ciel de plusieurs fêtes s'anime, et les sols ont plus de profondeur.

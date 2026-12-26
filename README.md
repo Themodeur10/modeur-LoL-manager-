@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.37.0 pour Windows](ModeurLolManager-0.37.0-windows.zip?raw=true)**
+**[Télécharger la version 0.38.0 pour Windows](ModeurLolManager-0.38.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -80,10 +80,10 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | Thème | Dates |
 |---|---|
 | Nouvel An | 31 décembre et 1er janvier |
-| Nouvel An lunaire | Selon la Lune : du 5 au 9 février en 2027 |
+| Nouvel An lunaire | Selon l'année, voir plus bas |
 | Saint-Valentin | Du 10 au 15 février |
 | Saint-Patrick | 17 mars |
-| Pâques | Selon l'année : du 20 au 29 mars en 2027 |
+| Pâques | Selon l'année, voir plus bas |
 | Poisson d'avril | 1er avril |
 | 14 Juillet | Du 13 au 15 juillet |
 | Été | Du 16 juillet au 31 août |
@@ -92,7 +92,23 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | Worlds | Du 3 au 15 novembre |
 | Noël | Du 1er décembre au 6 janvier, sauf pendant le Nouvel An |
 
-Les thèmes reviennent chaque année, sans mise à jour.
+Les thèmes reviennent chaque année, sans mise à jour. Ces deux-là changent de dates :
+
+| Année | Nouvel An lunaire | Pâques |
+|---|---|---|
+| 2027 | 5 au 9 février | 20 au 29 mars |
+| 2028 | 25 au 31 janvier | 8 au 17 avril |
+| 2029 | 12, 13 et 16 au 18 février | 24 mars au 2 avril |
+| 2030 | 2 au 8 février | 13 au 22 avril |
+| 2031 | 22 au 28 janvier | 5 au 14 avril |
+| 2032 | 10, 11 et 16 février | 20 au 29 mars |
+| 2033 | 30 janvier au 5 février | 9 au 18 avril |
+| 2034 | 18 au 24 février | 2 au 10 avril |
+| 2035 | 7 au 9 février | 18 au 26 mars |
+| 2036 | 27 janvier au 2 février | 5 au 14 avril |
+| 2037 | 15 au 20 février | 28 mars au 6 avril |
+
+Quand le Nouvel An lunaire tombe pendant la Saint-Valentin, il garde sa veille et son premier jour, et la Saint-Valentin garde le 14 février. Le 1er avril reste au Poisson d'avril, même pendant Pâques.
 
 ## Ce qu'elle ne fait pas
 

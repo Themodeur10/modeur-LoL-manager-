@@ -1,6 +1,7 @@
 {
-  "version": "0.37.0",
+  "version": "0.38.0",
   "notes": [
-    "Des décors plus vivants : le ciel de plusieurs fêtes s'anime, et les sols ont plus de profondeur."
+    "Des fêtes à la bonne année : les thèmes suivent les années tout seuls, sans mise à jour. Le Nouvel An a une nouvelle animation.",
+    "Nouvel An lunaire : son premier jour s'affiche toujours, même quand il tombe pendant la semaine de la Saint-Valentin."
   ]
 }
