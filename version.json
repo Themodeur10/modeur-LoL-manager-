@@ -1,6 +1,10 @@
 {
-  "version": "0.42.2",
+  "version": "0.43.0",
   "notes": [
-    "Mises à jour plus rapides : l'app cherche toutes les heures et prend toujours la dernière version, même si une autre attendait déjà le redémarrage."
+    "Raccourcis plus simples à changer : clique sur un raccourci, appuie sur la touche ou la combinaison voulue, comme Ctrl + Maj + F6, puis confirme, refais ou annule.",
+    "Enregistreur sur TFT : dans la page Vidéos, un interrupteur filme aussi tes parties de TFT. F6 y fait des clips.",
+    "Overlay TFT : choisis tes compos sur la page TFT. Pendant la partie, un panneau montre leurs champions, objets, composants et synergies. F9 le réduit, F10 le déplace.",
+    "Overlay Mayhem et Arena : un nouveau panneau « Augments » montre des augments et des objets pour ton champion, au début de la partie puis avec F9.",
+    "Tous les objets d'Arena : la liste complète du mode, avec un filtre et l'effet de chaque objet au survol."
   ]
 }

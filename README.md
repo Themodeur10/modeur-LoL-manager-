@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.42.2 pour Windows](ModeurLolManager-0.42.2-windows.zip?raw=true)**
+**[Télécharger la version 0.43.0 pour Windows](ModeurLolManager-0.43.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -25,8 +25,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Counter pick** : pendant la sélection, un clic sur un champion d'en face ouvre sa fiche. Tu y vois ses meilleurs counters avec leur winrate, s'il est fort en early, mid ou late, quoi faire avec chaque champion de ton pool, puis ses runes, l'ordre de ses compétences et son build.
 - **Mes pools** : autant de pools de 6 champions que tu veux, un seul actif à la fois, avec le winrate global de chacun.
 - **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
-- **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe.
-- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL.
+- **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe. Pendant la partie, un panneau montre des augments et des objets pour ton champion : les augments les plus joués en Mayhem, un choix selon sa classe et ses objets habituels en Arena. La page Arena liste aussi tous les objets du mode, avec leur effet au survol.
+- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL. Choisis tes compos avant de jouer, et un panneau te les rappelle pendant la partie, avec leurs champions, leurs objets et leurs composants.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
 - **Bilan d'après-match** : tes chiffres face à ta moyenne et à ton adversaire direct, tes courbes d'or, de CS et d'expérience avec les moments clés, ta part dans l'équipe et la carte de tes combats. Chaque partie de ton historique s'ouvre avec le même détail et compare tous les joueurs.
 - **Progression** : ta courbe de LP, des objectifs à te fixer, tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
@@ -37,8 +37,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu. La Téléportation que la quête donne au joueur du haut a aussi son compteur.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
 - **Coaching** : un tableau à dessiner par-dessus ton écran, transparent, blanc ou noir, ou la carte de la Faille avec des jetons à glisser : champions, dragons, baron, camps, sbires et tours. Les raccourcis habituels marchent pendant le dessin, comme `Ctrl + Z` pour annuler. Un cadre ou `Ctrl` + clic prend plusieurs jetons, et un clic droit règle leur taille.
-- **Enregistreur** : allume-le dans la page Vidéos et il filme tes parties tout seul, avec le son du jeu et jamais ton micro. `F6` garde les 30 dernières secondes, et tes éliminations sont clippées toutes seules. Tu choisis le dossier, la qualité et la place maximale. Tes vidéos restent sur ton PC.
-- **Apparence** : couleurs, taille, opacité et raccourcis au choix. La barre de titre prend les couleurs de l'app.
+- **Enregistreur** : allume-le dans la page Vidéos et il filme tes parties tout seul, avec le son du jeu et jamais ton micro. `F6` garde les 30 dernières secondes, et tes éliminations sont clippées toutes seules. Un second interrupteur filme aussi tes parties de TFT, avec des clips à la touche `F6`. Tu choisis le dossier, la qualité et la place maximale. Tes vidéos restent sur ton PC.
+- **Apparence** : couleurs, taille et opacité au choix. Pour changer un raccourci, clique dessus et appuie sur la touche ou la combinaison voulue. La barre de titre prend les couleurs de l'app.
 - **Thème de saison** : il arrive et s'en va à ses dates, sans avoir à relancer l'app. Il s'ouvre sur une petite animation sonore et joue une musique douce, que le bouton du son de l'accueil coupe. Tes couleurs passent devant les siennes si tu en choisis, et il se coupe dans les réglages.
 
 ![Pools de champions, avec le winrate global de chacun](captures/pools.png)
@@ -56,6 +56,10 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 ![Bilan d'une partie, avec les courbes et les moments clés](captures/bilan.png)
 
 ![Compos TFT du moment](captures/tft.png)
+
+![Overlay TFT, avec la compo choisie](captures/overlay-tft.png)
+
+![Panneau des augments en Mayhem](captures/overlay-augments.png)
 
 ![Réglage des panneaux de l'overlay](captures/overlays.png)
 
@@ -81,7 +85,7 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | `F6` | Garde les 30 dernières secondes en vidéo, si l'enregistreur est allumé |
 | `F7` | Masque ou réaffiche tout l'overlay |
 | `F8` | Lance ou annule le timer sous ta souris |
-| `F9` | Affiche ou masque les panneaux de début de partie |
+| `F9` | Affiche ou masque les panneaux de début de partie, dont les augments. Sur TFT, réduit le panneau des compos |
 | `F10` | Déplace les panneaux à l'écran |
 | `F11` | Ouvre ou ferme le tableau de coaching. `Échap` le ferme aussi |
 
