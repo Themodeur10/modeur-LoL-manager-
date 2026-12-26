@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.43.0 pour Windows](ModeurLolManager-0.43.0-windows.zip?raw=true)**
+**[Télécharger la version 0.44.0 pour Windows](ModeurLolManager-0.44.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -26,7 +26,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Mes pools** : autant de pools de 6 champions que tu veux, un seul actif à la fois, avec le winrate global de chacun.
 - **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe. Pendant la partie, un panneau montre des augments et des objets pour ton champion : les augments les plus joués en Mayhem, un choix selon sa classe et ses objets habituels en Arena. La page Arena liste aussi tous les objets du mode, avec leur effet au survol.
-- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL. Choisis tes compos avant de jouer, et un panneau te les rappelle pendant la partie, avec leurs champions, leurs objets et leurs composants.
+- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL. Choisis tes compos avant de jouer, et un panneau te les rappelle pendant la partie, avec leurs champions, leurs objets et leurs composants. Chaque compo se déroule en début, milieu et fin de partie, un clic sur un champion ouvre sa fiche, et une bande de portraits à poser au-dessus de la boutique rappelle qui prendre. En essai : l'app peut encadrer les champions de ta compo dans la boutique, si tu l'actives.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
 - **Bilan d'après-match** : tes chiffres face à ta moyenne et à ton adversaire direct, tes courbes d'or, de CS et d'expérience avec les moments clés, ta part dans l'équipe et la carte de tes combats. Chaque partie de ton historique s'ouvre avec le même détail et compare tous les joueurs.
 - **Progression** : ta courbe de LP, des objectifs à te fixer, tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
@@ -57,7 +57,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 
 ![Compos TFT du moment](captures/tft.png)
 
-![Overlay TFT, avec la compo choisie](captures/overlay-tft.png)
+![Overlay TFT : une étape de la compo, la fiche d'un champion et la bande des champions à prendre](captures/overlay-tft.png)
 
 ![Panneau des augments en Mayhem](captures/overlay-augments.png)
 
@@ -86,6 +86,7 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | `F7` | Masque ou réaffiche tout l'overlay |
 | `F8` | Lance ou annule le timer sous ta souris |
 | `F9` | Affiche ou masque les panneaux de début de partie, dont les augments. Sur TFT, réduit le panneau des compos |
+| `Ctrl + F9` | Sur TFT, passe à l'étape suivante de la compo |
 | `F10` | Déplace les panneaux à l'écran |
 | `F11` | Ouvre ou ferme le tableau de coaching. `Échap` le ferme aussi |
 
@@ -128,6 +129,7 @@ Quand le Nouvel An lunaire tombe pendant la Saint-Valentin, il garde sa veille e
 
 - Elle n'injecte rien dans le jeu et ne lit pas sa mémoire.
 - Elle ne joue pas à ta place et ne détecte pas les sorts adverses : c'est toujours toi qui lances un timer.
+- Elle ne choisit et n'achète rien à ta place dans TFT. Le surlignage de la boutique, éteint au départ, regarde seulement l'image de ton écran quand TFT est devant. Les règles publiées par Riot pour les apps l'excluent encore : à toi de choisir si tu l'allumes.
 - Elle n'affiche rien sur un joueur qui masque son nom.
 
 Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les winrates de matchup, les runes face à un adversaire, les statistiques d'objets, les augments de Mayhem et les compos TFT viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des champions, un poste et un mode, jamais ton nom.

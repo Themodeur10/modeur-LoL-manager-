@@ -2,6 +2,14 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.44.0 · 26 décembre 2026
+
+- **Overlay TFT par étapes** : chaque compo se déroule en début, milieu et fin de partie. Ctrl + F9 passe à l'étape suivante.
+- **Personnages à prendre** : une bande de portraits, à poser au-dessus de la boutique, rappelle ceux de l'étape choisie.
+- **Ta compo surlignée dans la boutique (essai)** : l'app encadre en or les champions de ta compo, et en blanc ceux de l'étape. À activer dans TFT > Overlay, avec un cadre à placer à la main si la boutique n'est pas trouvée.
+- **Fiche d'un personnage TFT** : clique sur un champion de la compo pour voir son sort, ses stats et ses synergies.
+- **Onglet Overlay dans TFT** : un aperçu, et un interrupteur pour chaque partie de l'overlay TFT.
+
 ## 0.43.0 · 26 décembre 2026
 
 - **Raccourcis plus simples à changer** : clique sur un raccourci, appuie sur la touche ou la combinaison voulue, comme Ctrl + Maj + F6, puis confirme, refais ou annule.
