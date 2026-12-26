@@ -1,7 +1,6 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.0",
   "notes": [
-    "Décors de fête refaits : tous les thèmes de saison ont de nouvelles images, plus proches du jeu.",
-    "Nouvelles musiques : chaque thème a maintenant une vraie musique, toujours à volume doux. Le bouton du son de l'accueil la coupe."
+    "Un décor propre à chaque fête : chaque thème de saison a maintenant sa scène à lui, avec ses personnages qui bougent."
   ]
 }
