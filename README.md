@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.45.0 pour Windows](ModeurLolManager-0.45.0-windows.zip?raw=true)**
+**[Télécharger la version 0.46.0 pour Windows](ModeurLolManager-0.46.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -15,6 +15,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 ## Ce que fait l'app
 
 - **Accueil et profils** : rangs, forme récente, champions du moment et historique détaillé, pour toi ou pour n'importe quel joueur de ton serveur. Un choix TFT montre ses rangs, sa place moyenne, son top 4, ses champions préférés et ses parties, avec leurs plateaux.
+- **Clients LoL et TFT** : l'app suit le premier client ouvert. Avec TFT, l'accueil et la progression montrent ton rang, tes parties et tes champions TFT. Si les deux sont ouverts, deux boutons passent de l'un à l'autre.
 - **Sélection des champions** :
   - le winrate de ton champion face à ton adversaire direct probable ;
   - un build conseillé qui contient déjà la réponse à l'équipe adverse, comme un anti-soin contre Aatrox, à importer en un clic ;
@@ -26,7 +27,7 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Mes pools** : autant de pools de 6 champions que tu veux, un seul actif à la fois, avec le winrate global de chacun.
 - **Mes builds** : tes propres runes et objets pour chaque champion, à importer dans LoL en un clic. Tu les retrouves pendant la sélection.
 - **ARAM, Mayhem et Arena** : objets et augments du mode, reconnus tout seuls pendant la sélection. Le build d'ARAM s'importe. Pendant la partie, un panneau montre des augments et des objets pour ton champion : les augments les plus joués en Mayhem, un choix selon sa classe et ses objets habituels en Arena. La page Arena liste aussi tous les objets du mode, avec leur effet au survol.
-- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL. Choisis tes compos avant de jouer, et un panneau te les rappelle, seulement pendant la partie, avec leurs champions, leurs objets et leurs composants. Chaque compo se déroule en début, milieu et fin de partie, un clic sur un champion ouvre sa fiche, et une bande de portraits à poser au-dessus de la boutique rappelle qui prendre. En essai : l'app peut encadrer les champions de ta compo dans la boutique, si tu l'actives.
+- **TFT** : les compos du moment, avec leurs champions, leurs objets, leurs synergies et leurs résultats. La page marche sans ouvrir LoL. Un clic sur un personnage ouvre sa fiche, comme en jeu, et l'onglet Personnages montre tout le set. Choisis tes compos avant de jouer, et un panneau te les rappelle, seulement pendant la partie, avec leurs champions, leurs objets et leurs composants. Chaque compo se déroule en début, milieu et fin de partie, un clic sur un champion ouvre sa fiche, et une bande de portraits à poser au-dessus de la boutique rappelle qui prendre. En essai : l'app peut encadrer les champions de ta compo dans la boutique, si tu l'actives.
 - **En partie** : ton build conseillé, et pour chaque joueur, son rang, ses winrates, son KDA et sa maîtrise du champion.
 - **Bilan d'après-match** : tes chiffres face à ta moyenne et à ton adversaire direct, tes courbes d'or, de CS et d'expérience avec les moments clés, ta part dans l'équipe et la carte de tes combats. Chaque partie de ton historique s'ouvre avec le même détail et compare tous les joueurs.
 - **Progression** : ta courbe de LP, des objectifs à te fixer, tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
@@ -73,6 +74,8 @@ Les joueurs sont fictifs. Leurs icônes aussi, sauf dans le coaching et sur les 
 2. Dans LoL, choisis le mode d'affichage **Sans bordure**.
 3. Ouvre le client LoL, puis lance `modeur-lol-manager.exe`.
 4. Pour cliquer sur les sorts dans le tableau des scores, cale-le en trois clics : **Overlays > Adversaires > Caler le tableau**, une fois contre chaque équipe.
+
+Pour tes stats TFT sans le client LoL ouvert, il faut ta propre clé Riot, valable pour TFT, à coller dans les réglages. Elle se demande sur le [site développeur de Riot](https://developer.riotgames.com/). Celle qu'il donne à la connexion dure 24 heures.
 
 L'app n'est pas signée, donc Windows peut afficher un écran bleu. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
 
@@ -132,7 +135,7 @@ Quand le Nouvel An lunaire tombe pendant la Saint-Valentin, il garde sa veille e
 - Elle ne choisit et n'achète rien à ta place dans TFT. Le surlignage de la boutique, éteint au départ, regarde seulement l'image de ton écran quand TFT est devant. Les règles publiées par Riot pour les apps l'excluent encore : à toi de choisir si tu l'allumes.
 - Elle n'affiche rien sur un joueur qui masque son nom.
 
-Les données viennent du client LoL et de l'API du jeu, sur ton PC. Les winrates de matchup, les runes face à un adversaire, les statistiques d'objets, les augments de Mayhem et les compos TFT viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des champions, un poste et un mode, jamais ton nom.
+Les données viennent du client LoL et de l'API du jeu, sur ton PC, ou de Riot si tu as mis ta clé. L'app ne demande rien au client TFT : elle regarde seulement s'il est ouvert. Les winrates de matchup, les runes face à un adversaire, les statistiques d'objets, les augments de Mayhem et les compos TFT viennent d'[OP.GG](https://op.gg), seulement si tu les actives. L'app lui envoie des champions, un poste et un mode, jamais ton nom.
 
 ---
 

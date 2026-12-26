@@ -2,6 +2,13 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.46.0 · 26 décembre 2026
+
+- **Le client TFT compte aussi** : l'app suit le premier client ouvert, LoL ou TFT. Si les deux le sont, deux boutons, League et TFT, passent de l'un à l'autre.
+- **Accueil et progression TFT** : avec TFT, ils montrent ton rang, tes parties et tes champions TFT. Sans le client LoL ouvert, il faut une clé Riot valable pour TFT, à coller dans les Réglages.
+- **Fiches TFT comme en jeu** : illustration, vie, mana, stats et capacité, avec les nombres en couleur. Dans l'overlay, passe d'un personnage de ta compo à l'autre d'un clic.
+- **Tous les personnages TFT** : un nouvel onglet de la page TFT montre tout le set, rangé par prix. Sur cette page, clique sur n'importe quel personnage pour ouvrir sa fiche.
+
 ## 0.45.0 · 26 décembre 2026
 
 - **Un seul overlay à la fois** : dans Overlays, une case par mode, Draft, ARAM, Mayhem, Arena et TFT. En cocher une décoche les autres, et celle de ta partie se coche toute seule.

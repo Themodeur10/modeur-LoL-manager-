@@ -1,10 +1,9 @@
 {
-  "version": "0.45.0",
+  "version": "0.46.0",
   "notes": [
-    "Un seul overlay à la fois : dans Overlays, une case par mode, Draft, ARAM, Mayhem, Arena et TFT. En cocher une décoche les autres, et celle de ta partie se coche toute seule.",
-    "TFT avec les autres overlays : ses réglages sont maintenant dans Overlays, case TFT. Dans Disposition, glisse son panneau et sa bande où tu veux.",
-    "Overlay TFT seulement en partie : il ne s'affiche plus quand TFT est juste ouvert. Il peut apparaître une minute après le début.",
-    "Profils TFT : sur la page Profil, choisis TFT pour voir les rangs, la place moyenne, le top 4, les champions préférés et l'historique d'un joueur, avec ses plateaux. Clique sur un joueur d'une partie pour ouvrir son profil. Si seul son plateau s'affiche, les sept autres demandent une clé Riot valable pour TFT dans les Réglages.",
-    "Fiches TFT à jour : l'app relit les prix, stats et synergies à chaque lancement, pour suivre les patchs."
+    "Le client TFT compte aussi : l'app suit le premier client ouvert, LoL ou TFT. Si les deux le sont, deux boutons, League et TFT, passent de l'un à l'autre.",
+    "Accueil et progression TFT : avec TFT, ils montrent ton rang, tes parties et tes champions TFT. Sans le client LoL ouvert, il faut une clé Riot valable pour TFT, à coller dans les Réglages.",
+    "Fiches TFT comme en jeu : illustration, vie, mana, stats et capacité, avec les nombres en couleur. Dans l'overlay, passe d'un personnage de ta compo à l'autre d'un clic.",
+    "Tous les personnages TFT : un nouvel onglet de la page TFT montre tout le set, rangé par prix. Sur cette page, clique sur n'importe quel personnage pour ouvrir sa fiche."
   ]
 }
