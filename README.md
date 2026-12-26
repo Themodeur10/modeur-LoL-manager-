@@ -37,8 +37,6 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Apparence** : couleurs, taille, opacité et raccourcis au choix. La barre de titre prend les couleurs de l'app.
 - **Thème de saison** : il arrive et s'en va à ses dates, sans avoir à relancer l'app. Il s'ouvre sur une petite animation sonore et joue une musique douce, que le bouton du son de l'accueil coupe. Tes couleurs passent devant les siennes si tu en choisis, et il se coupe dans les réglages.
 
-![Accueil avec le thème de Noël](captures/noel.png)
-
 ![Pools de champions, avec le winrate global de chacun](captures/pools.png)
 
 ![Champions du pool pendant la sélection, avec le winrate estimé de chacun](captures/pool.png)
@@ -76,6 +74,25 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | `F8` | Lance ou annule le timer sous ta souris |
 | `F9` | Affiche ou masque les panneaux de début de partie |
 | `F10` | Déplace les panneaux à l'écran |
+
+## Calendrier des thèmes de saison
+
+| Thème | Dates |
+|---|---|
+| Nouvel An | 31 décembre et 1er janvier |
+| Nouvel An lunaire | Selon la Lune : du 5 au 9 février en 2027 |
+| Saint-Valentin | Du 10 au 15 février |
+| Saint-Patrick | 17 mars |
+| Pâques | Selon l'année : du 20 au 29 mars en 2027 |
+| Poisson d'avril | 1er avril |
+| 14 Juillet | Du 13 au 15 juillet |
+| Été | Du 16 juillet au 31 août |
+| Halloween | Du 15 octobre au 2 novembre, sauf le 27 octobre |
+| Anniversaire de LoL | 27 octobre |
+| Worlds | Du 3 au 15 novembre |
+| Noël | Du 1er décembre au 6 janvier, sauf pendant le Nouvel An |
+
+Les thèmes reviennent chaque année, sans mise à jour.
 
 ## Ce qu'elle ne fait pas
 
