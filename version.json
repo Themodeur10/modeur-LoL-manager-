@@ -1,9 +1,6 @@
 {
-  "version": "0.42.0",
+  "version": "0.42.1",
   "notes": [
-    "Bilan plus complet : courbes d'or, de CS et d'expérience avec tes éliminations, tes morts et les objectifs, début, milieu et fin de partie, ta part dans l'équipe et la carte de tes combats.",
-    "Matchs en détail : ouvre une partie de l'historique pour comparer tous les joueurs ou revoir son déroulé.",
-    "Progression : tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records.",
-    "Counter pick en un clic : pendant la sélection, un clic gauche sur un champion d'en face ouvre sa fiche. Un clic droit ouvre un menu avec « Voir le counter pick »."
+    "Carte de la Faille corrigée : la rivière s'arrête de chaque côté de la mid, et les murs suivent mieux la vraie carte. Elle change dans le coaching et dans le bilan d'après-match."
   ]
 }

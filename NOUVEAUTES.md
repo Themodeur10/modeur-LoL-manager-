@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.42.1 · 26 décembre 2026
+
+- **Carte de la Faille corrigée** : la rivière s'arrête de chaque côté de la mid, et les murs suivent mieux la vraie carte. Elle change dans le coaching et dans le bilan d'après-match.
+
 ## 0.42.0 · 26 décembre 2026
 
 - **Bilan plus complet** : courbes d'or, de CS et d'expérience avec tes éliminations, tes morts et les objectifs, début, milieu et fin de partie, ta part dans l'équipe et la carte de tes combats.
