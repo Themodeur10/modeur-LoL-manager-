@@ -1,6 +1,6 @@
 {
-  "version": "0.29.1",
+  "version": "0.30.0",
   "notes": [
-    "Correction : la 0.29.0 avait été publiée avec un fichier d'essai. Cette version le remplace, et rien ne change à l'écran."
+    "Thème de saison : il arrive et s'en va à ses dates, sans avoir à relancer l'app."
   ]
 }
