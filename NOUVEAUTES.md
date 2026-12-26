@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.40.0 · 26 décembre 2026
+
+- **Raccourcis du coaching** : pendant que tu dessines, Ctrl + Z annule et Ctrl + Y rétablit. Suppr efface l'élément choisi, Ctrl + C et Ctrl + V le copient.
+- **Anti-soin mieux conseillé** : l'app ne propose plus d'objet anti-soin à Katarina, Singed et Varus, car leurs compétences réduisent déjà les soins.
+
 ## 0.39.0 · 26 décembre 2026
 
 - **Counter pick** : pendant la sélection, un clic droit sur un champion d'en face ouvre sa fiche. Tu la trouves aussi dans le menu.
