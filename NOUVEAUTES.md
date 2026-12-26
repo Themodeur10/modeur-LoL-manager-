@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.35.0 · 26 décembre 2026
+
+- **Décors de fête refaits** : tous les thèmes de saison ont de nouvelles images, plus proches du jeu.
+- **Nouvelles musiques** : chaque thème a maintenant une vraie musique, toujours à volume doux. Le bouton du son de l'accueil la coupe.
+
 ## 0.34.0 · 26 décembre 2026
 
 - **Ouverture avec du son** : l'animation d'ouverture a maintenant son effet sonore, différent pour chaque fête. La musique du thème commence juste après.

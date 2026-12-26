@@ -1,7 +1,7 @@
 {
-  "version": "0.34.0",
+  "version": "0.35.0",
   "notes": [
-    "Ouverture avec du son : l'animation d'ouverture a maintenant son effet sonore, différent pour chaque fête. La musique du thème commence juste après.",
-    "Bouton du son : il est plus grand, en couleur et avec son texte, en haut à droite de l'accueil. Un clic coupe la musique et les effets, un autre les remet."
+    "Décors de fête refaits : tous les thèmes de saison ont de nouvelles images, plus proches du jeu.",
+    "Nouvelles musiques : chaque thème a maintenant une vraie musique, toujours à volume doux. Le bouton du son de l'accueil la coupe."
   ]
 }
