@@ -1,8 +1,9 @@
 {
-  "version": "0.47.0",
+  "version": "0.48.0",
   "notes": [
-    "Le client LoL suffit pour tout : l'app y lit aussi tes stats TFT. Elle ne suit plus le client TFT, et ne demande plus de compte ni de clé Riot à l'accueil.",
-    "Un choix League of Legends / TFT : en haut de l'accueil et de la Progression, il passe de l'un à l'autre et reste en place à la prochaine ouverture.",
-    "Progression TFT : elle se met à jour après chaque partie, tant que le client LoL est ouvert."
+    "Historique corrigé : « Charger plus de parties » ne remet plus les mêmes parties en boucle, en LoL comme en TFT. S'il n'y a rien de plus ancien, l'app le dit.",
+    "Tes propres compos TFT : dans l'onglet « Mes compos » de la page TFT, choisis tes personnages, leurs étoiles et leurs objets. Les synergies se comptent toutes seules. Le crayon d'une compo méta en fait une copie à modifier.",
+    "Compos favorites : une étoile met n'importe quelle compo en favori, dans l'app et dans l'overlay. Celles que tu avais mises sur l'overlay le deviennent.",
+    "Overlay TFT en deux listes : tes favoris d'abord, puis toutes les compos méta. Fais-les défiler à la molette ou avec les flèches, et replie-les d'un clic sur leur titre."
   ]
 }

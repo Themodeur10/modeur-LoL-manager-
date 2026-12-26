@@ -2,6 +2,13 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.48.0 · 26 décembre 2026
+
+- **Historique corrigé** : « Charger plus de parties » ne remet plus les mêmes parties en boucle, en LoL comme en TFT. S'il n'y a rien de plus ancien, l'app le dit.
+- **Tes propres compos TFT** : dans l'onglet « Mes compos » de la page TFT, choisis tes personnages, leurs étoiles et leurs objets. Les synergies se comptent toutes seules. Le crayon d'une compo méta en fait une copie à modifier.
+- **Compos favorites** : une étoile met n'importe quelle compo en favori, dans l'app et dans l'overlay. Celles que tu avais mises sur l'overlay le deviennent.
+- **Overlay TFT en deux listes** : tes favoris d'abord, puis toutes les compos méta. Fais-les défiler à la molette ou avec les flèches, et replie-les d'un clic sur leur titre.
+
 ## 0.47.0 · 26 décembre 2026
 
 - **Le client LoL suffit pour tout** : l'app y lit aussi tes stats TFT. Elle ne suit plus le client TFT, et ne demande plus de compte ni de clé Riot à l'accueil.
