@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.49.0 · 27 décembre 2026
+
+- **Nouveau menu des overlays** : tous les panneaux et leurs options se voient d'un coup, en boutons qui restent enfoncés quand ils sont actifs. La roue dentée ouvre les réglages détaillés d'un panneau.
+- **Tes presets d'overlay** : dans l'onglet Presets, enregistre ton affichage sous un nom et retrouve-le d'un clic. LoL et TFT ont chacun les leurs.
+- **Affichages tout prêts** : Discret, Essentiel, Équilibré et Complet sont maintenant dans l'onglet Presets.
+
 ## 0.48.0 · 26 décembre 2026
 
 - **Historique corrigé** : « Charger plus de parties » ne remet plus les mêmes parties en boucle, en LoL comme en TFT. S'il n'y a rien de plus ancien, l'app le dit.

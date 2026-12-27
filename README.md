@@ -5,7 +5,7 @@
 Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porofessor : tes stats, celles des joueurs de ta partie, et un overlay que tu règles comme tu veux.
 
 <!-- version -->
-**[Télécharger la version 0.48.0 pour Windows](ModeurLolManager-0.48.0-windows.zip?raw=true)**
+**[Télécharger la version 0.49.0 pour Windows](ModeurLolManager-0.49.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -33,8 +33,8 @@ Un compagnon League of Legends pour Windows, à la manière de Blitz ou de Porof
 - **Progression** : ta courbe de LP, des objectifs à te fixer, tes parties jour par jour, quand tu gagnes, ce qui change entre victoires et défaites, et tes records. Solo/duo, flex, draft normale, ARAM, Mayhem, Arena et TFT ont chacun leurs chiffres.
 - **Matchups** : prépare un duel avant de jouer, avec un conseil, les runes et les objets. Tes propres notes te sont rappelées en sélection et en partie.
 - **Overlay** : des panneaux à placer où tu veux, par exemple les équipes, les objectifs, ton build ou ton duel de voie.
-- **Un overlay par mode** : coche Draft, ARAM, Mayhem, Arena ou TFT en haut de la page Overlays, et place ses panneaux où tu veux. En cocher un décoche les autres, et celui de ta partie se coche tout seul.
-- **Préréglages** : un clic prépare l'overlay pour la Faille, l'ARAM, Mayhem et l'Arena. Le bon s'active au début de la partie.
+- **Un overlay par mode** : choisis Draft, ARAM, Mayhem, Arena ou TFT en haut de la page Overlays, puis allume ses panneaux et leurs options d'un clic. Un seul est actif à la fois, et celui de ta partie s'active tout seul.
+- **Presets** : enregistre ton affichage sous un nom et retrouve-le d'un clic, en LoL comme en TFT. Quatre affichages tout prêts vont du plus discret au plus complet, et un clic prépare l'overlay pour la Faille, l'ARAM, Mayhem et l'Arena. Le bon s'active au début de la partie.
 - **Timers des sorts adverses** : tu cliques sur le sort d'un adversaire quand il l'utilise, dans l'overlay ou dans le tableau des scores, et l'app compte le temps qui reste. Le sort clignote quand il est revenu. La Téléportation que la quête donne au joueur du haut a aussi son compteur.
 - **Runes adverses** : tiens Tab pour voir l'arbre de runes secondaire de chaque adversaire à côté de ses sorts.
 - **Coaching** : un tableau à dessiner par-dessus ton écran, transparent, blanc ou noir, ou la carte de la Faille avec des jetons à glisser : champions, dragons, baron, camps, sbires et tours. Les raccourcis habituels marchent pendant le dessin, comme `Ctrl + Z` pour annuler. Un cadre ou `Ctrl` + clic prend plusieurs jetons, et un clic droit règle leur taille.
