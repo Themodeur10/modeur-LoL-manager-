@@ -107,6 +107,7 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | Saint-Patrick | 17 mars |
 | Pâques | Selon l'année, voir plus bas |
 | Poisson d'avril | 1er avril |
+| Aïd al-Adha | Selon l'année, voir plus bas |
 | 14 Juillet | Du 13 au 15 juillet |
 | Été | Du 16 juillet au 31 août |
 | Halloween | Du 15 octobre au 2 novembre, sauf le 27 octobre |
@@ -114,23 +115,25 @@ Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Rég
 | Worlds | Du 3 au 15 novembre |
 | Noël | Du 1er décembre au 6 janvier, sauf pendant le Nouvel An |
 
-Les thèmes reviennent chaque année, sans mise à jour. Ces deux-là changent de dates :
+Les thèmes reviennent chaque année, sans mise à jour. Ces trois-là changent de dates :
 
-| Année | Nouvel An lunaire | Pâques |
-|---|---|---|
-| 2027 | 5 au 9 février | 20 au 29 mars |
-| 2028 | 25 au 31 janvier | 8 au 17 avril |
-| 2029 | 12, 13 et 16 au 18 février | 24 mars au 2 avril |
-| 2030 | 2 au 8 février | 13 au 22 avril |
-| 2031 | 22 au 28 janvier | 5 au 14 avril |
-| 2032 | 10, 11 et 16 février | 20 au 29 mars |
-| 2033 | 30 janvier au 5 février | 9 au 18 avril |
-| 2034 | 18 au 24 février | 2 au 10 avril |
-| 2035 | 7 au 9 février | 18 au 26 mars |
-| 2036 | 27 janvier au 2 février | 5 au 14 avril |
-| 2037 | 15 au 20 février | 28 mars au 6 avril |
+| Année | Nouvel An lunaire | Pâques | Aïd al-Adha |
+|---|---|---|---|
+| 2027 | 5 au 9 février | 20 au 29 mars | 15 au 19 mai |
+| 2028 | 25 au 31 janvier | 8 au 17 avril | 4 au 8 mai |
+| 2029 | 12, 13 et 16 au 18 février | 24 au 31 mars et 2 avril | 23 au 27 avril |
+| 2030 | 2 au 8 février | 17 au 22 avril | 12 au 16 avril |
+| 2031 | 22 au 28 janvier | 6 au 14 avril | 2 au 5 avril |
+| 2032 | 10, 11 et 16 février | 20 mars et 26 au 29 mars | 21 au 25 mars |
+| 2033 | 30 janvier au 5 février | 9 au 18 avril | 10 au 14 mars |
+| 2034 | 18 au 24 février | 2 au 10 avril | 28 février au 4 mars |
+| 2035 | 7 au 9 février | 18 au 26 mars | 17 au 21 février |
+| 2036 | 27 janvier au 2 février | 5 au 14 avril | 6 au 10 février |
+| 2037 | 15 au 20 février | 28 au 31 mars et 2 au 6 avril | 25 au 29 janvier |
 
 Quand le Nouvel An lunaire tombe pendant la Saint-Valentin, il garde sa veille et son premier jour, et la Saint-Valentin garde le 14 février. Le 1er avril reste au Poisson d'avril, même pendant Pâques.
+
+L'Aïd al-Adha s'affiche de la veille à trois jours après, d'après le calendrier officiel saoudien. La fête peut bouger d'un jour selon le pays et l'observation de la lune : le thème couvre cet écart. S'il tombe pendant Pâques, il passe devant.
 
 ## Ce qu'elle ne fait pas
 
