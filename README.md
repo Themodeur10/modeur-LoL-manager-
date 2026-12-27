@@ -20,6 +20,27 @@ Un compagnon pour League of Legends et Teamfight Tactics, sur Windows. Il réuni
 
 L'app a aussi un tableau de coaching, un enregistreur de parties et des thèmes de saison.
 
+## Les pages de l'app
+
+Une explication par case du menu, à gauche de la fenêtre, puis le coaching.
+
+| Page | À quoi elle sert |
+|---|---|
+| **Accueil** | Ton résumé, pour LoL ou pour TFT : tes rangs, ta forme récente, tes champions du moment et tes dernières parties. |
+| **Profil** | Ton historique, tes stats par champion et ta maîtrise. Clique sur une partie pour voir son détail. La recherche en haut ouvre le profil d'un autre joueur de ton serveur. |
+| **Progression** | Le bilan de chaque partie, comparé à tes moyennes, et l'évolution de ton jeu : LP, winrates par champion et par rôle. Tu peux aussi te fixer des objectifs. |
+| **Champions** | La fiche de chaque champion : tes stats avec lui, ses runes et son build. Choisis entre la Faille, l'ARAM, l'ARAM du chaos (Mayhem) et l'Arena. |
+| **Mes pools** | Les champions que tu aimes jouer à un poste, 6 au plus par pool. Pendant la sélection, l'app compare ceux du pool actif et t'en conseille un. |
+| **Mes builds** | Tes propres pages de runes et tes propres objets pour un champion. Tu les importes dans LoL en un clic. |
+| **Matchups** | Ton duel face à un champion : un conseil, le winrate de ce duel, les runes et les objets joués contre lui. Tu peux y écrire tes notes, que tu retrouves pendant la sélection et en partie. |
+| **Counter pick** | Les meilleurs choix contre un champion, les moments où il est le plus fort, et des conseils pour chaque champion de ton pool. Pendant la sélection, clique sur un adversaire pour ouvrir sa fiche. |
+| **Sélection** | S'ouvre pendant la sélection des champions. Elle montre les choix et les bannissements, ton pool, le winrate de ton duel, et le build et les runes à importer. |
+| **En partie** | S'ouvre au début de la partie. Elle montre ton build conseillé, tes notes, et une carte par joueur avec son rang, ses winrates et son KDA. |
+| **TFT** | Les compos du moment, avec leurs objets et leurs synergies, et la fiche de chaque personnage. Tu peux créer tes propres compos et mettre tes préférées en favori. |
+| **Vidéos** | L'enregistreur d'écran, à activer ici pour LoL, TFT ou les deux. Il filme tes parties tout seul et garde des clips de tes éliminations sur LoL, ou des 30 dernières secondes avec `F6`. Tu choisis la qualité, le son, le dossier et la place à ne pas dépasser. |
+| **Overlays** | Les panneaux affichés par-dessus le jeu, avec un affichage différent pour chaque mode. Tu choisis leur contenu, leur place, leur taille et leurs raccourcis, puis tu enregistres le tout en preset. |
+| **Coaching** | Un onglet de la page Overlays. Il ouvre un tableau sur l'écran pour dessiner, écrire, ou placer des champions sur la carte de la Faille. `F11` l'ouvre et le ferme. |
+
 ![Compos TFT du moment](captures/tft.png)
 
 ![Overlay TFT](captures/overlay-favoris.png)
