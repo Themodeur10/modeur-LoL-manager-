@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.50.0 · 27 décembre 2026
+
+- **Thème de l'Aïd al-Adha** : l'app a maintenant son thème pour l'Aïd, avec son décor, son logo et sa musique. Il s'allume de la veille à trois jours après, à ses vraies dates chaque année.
+
 ## 0.49.0 · 27 décembre 2026
 
 - **Nouveau menu des overlays** : tous les panneaux et leurs options se voient d'un coup, en boutons qui restent enfoncés quand ils sont actifs. La roue dentée ouvre les réglages détaillés d'un panneau.

@@ -1,8 +1,6 @@
 {
-  "version": "0.49.0",
+  "version": "0.50.0",
   "notes": [
-    "Nouveau menu des overlays : tous les panneaux et leurs options se voient d'un coup, en boutons qui restent enfoncés quand ils sont actifs. La roue dentée ouvre les réglages détaillés d'un panneau.",
-    "Tes presets d'overlay : dans l'onglet Presets, enregistre ton affichage sous un nom et retrouve-le d'un clic. LoL et TFT ont chacun les leurs.",
-    "Affichages tout prêts : Discret, Essentiel, Équilibré et Complet sont maintenant dans l'onglet Presets."
+    "Thème de l'Aïd al-Adha : l'app a maintenant son thème pour l'Aïd, avec son décor, son logo et sa musique. Il s'allume de la veille à trois jours après, à ses vraies dates chaque année."
   ]
 }
