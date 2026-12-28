@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.51.0 · 28 décembre 2026
+
+- **Runes importées toutes seules** : une case à cocher sous les runes conseillées, dans Sélection, les importe dès que ton champion est verrouillé. Elles suivent ton vis-à-vis jusqu'à la fin de la sélection, sauf si tu changes tes runes toi-même. Elle est décochée au départ, et ne sert que sur la Faille.
+- **Séraphine et Aatrox en partie** : leur icône s'affiche de nouveau, avec leur maîtrise et leurs parties récentes sur ce champion.
+- **Thème de l'Aïd** : clique sur Akshan, dans le décor ou dans le menu, et il dit « MashAllah ».
+
 ## 0.50.0 · 27 décembre 2026
 
 - **Thème de l'Aïd al-Adha** : l'app a maintenant son thème pour l'Aïd, avec son décor, son logo et sa musique. Il s'allume de la veille à trois jours après, à ses vraies dates chaque année.
