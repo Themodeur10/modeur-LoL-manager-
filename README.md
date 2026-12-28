@@ -2,6 +2,8 @@
 
 # ModeurLolManager
 
+*MLM, le smurfing nouvelle génération.*
+
 Un compagnon pour League of Legends et Teamfight Tactics, sur Windows. Il réunit tes stats, la préparation de tes parties et plusieurs overlays à afficher par-dessus le jeu.
 
 <!-- version -->
