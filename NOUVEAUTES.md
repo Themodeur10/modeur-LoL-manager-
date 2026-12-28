@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.51.1 · 28 décembre 2026
+
+- **Runes automatiques plus visibles** : dans Sélection, un interrupteur sous les runes conseillées remplace la petite case à cocher.
+
 ## 0.51.0 · 28 décembre 2026
 
 - **Runes importées toutes seules** : une case à cocher sous les runes conseillées, dans Sélection, les importe dès que ton champion est verrouillé. Elles suivent ton vis-à-vis jusqu'à la fin de la sélection, sauf si tu changes tes runes toi-même. Elle est décochée au départ, et ne sert que sur la Faille.
