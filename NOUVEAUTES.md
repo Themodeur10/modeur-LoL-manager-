@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.52.1 · 28 décembre 2026
+
+- **Touches par champion dans les presets** : un preset garde et remet maintenant les touches réglées pour un seul champion, et retire celles qu'il n'a pas. Les champions concernés sont écrits sous son nom.
+- **Presets de la 0.52.0 à refaire** : ils n'ont pas ces touches. Remets tes touches en jeu, puis clique sur les flèches du preset pour le remplacer.
+- **Bouton « Appliquer » grisé** : l'app dit pourquoi, et prévient quand un nouveau preset est identique à un autre.
+
 ## 0.52.0 · 28 décembre 2026
 
 - **Presets de paramètres LoL** : dans Réglages, l'onglet Paramètres LoL garde tout ton menu Échap dans un preset, autant que tu en veux : touches, objets, balises, pings, sorts, carte, interface, son et graphismes.

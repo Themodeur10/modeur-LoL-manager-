@@ -5,7 +5,7 @@
 Un compagnon pour League of Legends et Teamfight Tactics, sur Windows. Il réunit tes stats, la préparation de tes parties et plusieurs overlays à afficher par-dessus le jeu.
 
 <!-- version -->
-**[Télécharger la version 0.52.0 pour Windows](ModeurLolManager-0.52.0-windows.zip?raw=true)**
+**[Télécharger la version 0.52.1 pour Windows](ModeurLolManager-0.52.1-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
