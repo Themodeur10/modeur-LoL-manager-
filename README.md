@@ -5,7 +5,7 @@
 Un compagnon pour League of Legends et Teamfight Tactics, sur Windows. Il réunit tes stats, la préparation de tes parties et plusieurs overlays à afficher par-dessus le jeu.
 
 <!-- version -->
-**[Télécharger la version 0.51.1 pour Windows](ModeurLolManager-0.51.1-windows.zip?raw=true)**
+**[Télécharger la version 0.52.0 pour Windows](ModeurLolManager-0.52.0-windows.zip?raw=true)**
 <!-- /version -->
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
@@ -39,6 +39,7 @@ Une explication par case du menu, à gauche de la fenêtre, puis le coaching.
 | **TFT** | Les compos du moment, avec leurs objets et leurs synergies, et la fiche de chaque personnage. Tu peux créer tes propres compos et mettre tes préférées en favori. |
 | **Vidéos** | L'enregistreur d'écran, à activer ici pour LoL, TFT ou les deux. Il filme tes parties tout seul et garde des clips de tes éliminations sur LoL, ou des 30 dernières secondes avec `F6`. Tu choisis la qualité, le son, le dossier et la place à ne pas dépasser. |
 | **Overlays** | Les panneaux affichés par-dessus le jeu, avec un affichage différent pour chaque mode. Tu choisis leur contenu, leur place, leur taille et leurs raccourcis, puis tu enregistres le tout en preset. |
+| **Réglages** | L'apparence de l'app, les mises à jour et tes presets de paramètres LoL : touches, carte, interface, son et graphismes. Tu en crées autant que tu veux et tu les appliques d'un clic, même sur un autre compte. |
 | **Coaching** | Un onglet de la page Overlays. Il ouvre un tableau sur l'écran pour dessiner, écrire, ou placer des champions sur la carte de la Faille. `F11` l'ouvre et le ferme. |
 
 ![Compos TFT du moment](captures/tft.png)

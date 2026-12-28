@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.52.0 · 28 décembre 2026
+
+- **Presets de paramètres LoL** : dans Réglages, l'onglet Paramètres LoL garde tout ton menu Échap dans un preset, autant que tu en veux : touches, objets, balises, pings, sorts, carte, interface, son et graphismes.
+- **Remis d'un clic, même sur un autre compte** : « Appliquer » pose le preset choisi sur le compte connecté, en entier ou seulement ses touches. L'app garde ceux d'avant, et « Remettre » les ramène.
+- **Logo de la devise** : la devise de MLM a son logo en haut de l'accueil, aux couleurs de chaque thème.
+
 ## 0.51.1 · 28 décembre 2026
 
 - **Runes automatiques plus visibles** : dans Sélection, un interrupteur sous les runes conseillées remplace la petite case à cocher.
