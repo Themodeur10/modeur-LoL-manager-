@@ -7,7 +7,7 @@
 Windows용 리그 오브 레전드와 전략적 팀 전투(TFT) 도우미입니다. 내 통계, 게임 준비, 그리고 게임 위에 표시되는 여러 오버레이를 한곳에 모았습니다.
 
 <!-- version -->
-**[Windows용 0.54.0 버전 다운로드](ModeurLolManager-0.54.0-windows.zip?raw=true)**
+**[Windows용 0.55.0 버전 다운로드](ModeurLolManager-0.55.0-windows.zip?raw=true)**
 <!-- /version -->
 
 앱은 한국어, 영어, 프랑스어, 스페인어, 독일어, 중국어 간체, 일본어를 지원합니다. 창 위쪽의 지구본이나 **설정 > 화면**에서 언어를 고르세요.

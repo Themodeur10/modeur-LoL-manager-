@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.55.0 · 29 décembre 2026
+
+- **Arc de Triomphe au 14 juillet** : il rejoint la tour Eiffel dans le fond du thème, avec un grand drapeau français qui ondule sous sa voûte.
+
 ## 0.54.0 · 29 décembre 2026
 
 - **Boutique de Mes builds** : elle ressemble maintenant à celle de LoL. Un onglet montre tous les objets, un autre les plus joués sur le champion du build, et il y en a un par classe : combattants, tireurs, assassins, mages, tanks et supports.
