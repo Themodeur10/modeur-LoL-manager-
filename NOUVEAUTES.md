@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.55.2 · 29 décembre 2026
+
+- **Thèmes de saison** : petites retouches.
+
 ## 0.55.1 · 29 décembre 2026
 
 - **Thèmes de saison** : petites retouches.
