@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.55.1 · 29 décembre 2026
+
+- **Thèmes de saison** : petites retouches.
+
 ## 0.55.0 · 29 décembre 2026
 
 - **Arc de Triomphe au 14 juillet** : il rejoint la tour Eiffel dans le fond du thème, avec un grand drapeau français qui ondule sous sa voûte.
