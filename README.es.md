@@ -14,7 +14,7 @@ La aplicación está disponible en español, inglés, francés, alemán, chino s
 
 [Ver las novedades de cada versión (en francés)](NOUVEAUTES.md)
 
-![Inicio de la aplicación](captures/accueil.png)
+![Inicio de la aplicación](captures/es/accueil.png)
 
 ## Qué hace la aplicación
 
@@ -46,11 +46,11 @@ Una explicación por cada entrada del menú, a la izquierda de la ventana, y des
 | **Ajustes** | La apariencia y el idioma de la aplicación, las actualizaciones y tus presets de ajustes de LoL: teclas, mapa, interfaz, sonido y gráficos. Crea tantos como quieras y aplícalos con un clic, incluso en otra cuenta. |
 | **Coaching** | Una pestaña de la página Overlays. Abre una pizarra en la pantalla para dibujar, escribir o colocar campeones en el mapa de la Grieta. `F11` la abre y la cierra. |
 
-![Composiciones de TFT del momento](captures/tft.png)
+![Composiciones de TFT del momento](captures/es/tft.png)
 
-![Overlay de TFT](captures/overlay-favoris.png)
+![Overlay de TFT](captures/es/overlay-tft.png)
 
-![Balance de una partida de LoL](captures/bilan.png)
+![Balance de una partida de LoL](captures/es/bilan.png)
 
 Los jugadores que aparecen son ficticios.
 

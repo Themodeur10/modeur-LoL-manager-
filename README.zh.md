@@ -14,7 +14,7 @@
 
 [查看每个版本的更新内容（法语）](NOUVEAUTES.md)
 
-![应用首页](captures/accueil.png)
+![应用首页](captures/zh/accueil.png)
 
 ## 应用功能
 
@@ -46,11 +46,11 @@
 | **设置** | 应用的外观和语言、更新，以及你的 LoL 设置预设：按键、地图、界面、声音和画面。数量不限，一键应用，换账号也可以。 |
 | **教学** | “悬浮层”页面中的一个标签。它在屏幕上打开画板，可以绘图、写字，或在召唤师峡谷地图上放置英雄。`F11` 打开和关闭。 |
 
-![当前云顶阵容](captures/tft.png)
+![当前云顶阵容](captures/zh/tft.png)
 
-![云顶悬浮层](captures/overlay-favoris.png)
+![云顶悬浮层](captures/zh/overlay-tft.png)
 
-![LoL 对局总结](captures/bilan.png)
+![LoL 对局总结](captures/zh/bilan.png)
 
 图中的玩家均为虚构。
 

@@ -14,7 +14,7 @@ Windows用のLeague of LegendsとTeamfight Tactics（TFT）のサポートアプ
 
 [各バージョンの新着情報を見る（フランス語）](NOUVEAUTES.md)
 
-![アプリのホーム](captures/accueil.png)
+![アプリのホーム](captures/ja/accueil.png)
 
 ## アプリでできること
 
@@ -46,11 +46,11 @@ Windows用のLeague of LegendsとTeamfight Tactics（TFT）のサポートアプ
 | **設定** | アプリの外観と言語、アップデート、LoLの設定プリセット：キー、マップ、インターフェース、音声、グラフィック。いくつでも作成でき、別のアカウントにもワンクリックで適用できます。 |
 | **コーチング** | 「オーバーレイ」ページのタブです。画面にボードを開き、絵や文字をかいたり、リフトのマップにチャンピオンを置いたりできます。`F11`で開閉します。 |
 
-![現在のTFT構成](captures/tft.png)
+![現在のTFT構成](captures/ja/tft.png)
 
-![TFTのオーバーレイ](captures/overlay-favoris.png)
+![TFTのオーバーレイ](captures/ja/overlay-tft.png)
 
-![LoLの試合のまとめ](captures/bilan.png)
+![LoLの試合のまとめ](captures/ja/bilan.png)
 
 表示されているプレイヤーは架空のものです。
 
