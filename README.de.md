@@ -14,7 +14,7 @@ Die App gibt es auf Deutsch, Englisch, Französisch, Spanisch, vereinfachtem Chi
 
 [Neuigkeiten jeder Version ansehen (auf Französisch)](NOUVEAUTES.md)
 
-![Startseite der App](captures/accueil.png)
+![Startseite der App](captures/de/accueil.png)
 
 ## Was die App macht
 
@@ -46,11 +46,11 @@ Eine Erklärung pro Menüpunkt links im Fenster, danach das Coaching.
 | **Einstellungen** | Aussehen und Sprache der App, Updates und deine Presets mit LoL-Einstellungen: Tasten, Karte, Oberfläche, Ton und Grafik. Erstell so viele du willst und wende sie mit einem Klick an, auch auf einem anderen Konto. |
 | **Coaching** | Ein Tab der Seite Overlays. Er öffnet eine Tafel auf dem Bildschirm, um zu zeichnen, zu schreiben oder Champions auf der Karte der Kluft zu platzieren. `F11` öffnet und schließt sie. |
 
-![Aktuelle TFT-Kompositionen](captures/tft.png)
+![Aktuelle TFT-Kompositionen](captures/de/tft.png)
 
-![TFT-Overlay](captures/overlay-favoris.png)
+![TFT-Overlay](captures/de/overlay-tft.png)
 
-![Bilanz eines LoL-Spiels](captures/bilan.png)
+![Bilanz eines LoL-Spiels](captures/de/bilan.png)
 
 Die gezeigten Spieler sind erfunden.
 

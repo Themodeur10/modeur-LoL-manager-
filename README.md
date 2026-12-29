@@ -14,7 +14,7 @@ The app is available in English, French, Spanish, German, Simplified Chinese, Ko
 
 [See what's new in each version (in French)](NOUVEAUTES.md)
 
-![App home page](captures/accueil.png)
+![App home page](captures/en/accueil.png)
 
 ## What the app does
 
@@ -46,11 +46,11 @@ One explanation per menu entry, on the left of the window, then coaching.
 | **Settings** | The app's appearance and language, updates and your LoL settings presets: keys, map, interface, sound and graphics. Create as many as you want and apply them in one click, even on another account. |
 | **Coaching** | A tab of the Overlays page. It opens a board on the screen to draw, write, or place champions on the map of the Rift. `F11` opens and closes it. |
 
-![Current TFT comps](captures/tft.png)
+![Current TFT comps](captures/en/tft.png)
 
-![TFT overlay](captures/overlay-favoris.png)
+![TFT overlay](captures/en/overlay-tft.png)
 
-![Report of a LoL game](captures/bilan.png)
+![Report of a LoL game](captures/en/bilan.png)
 
 The players shown are made up.
 

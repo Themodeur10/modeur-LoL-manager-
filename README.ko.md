@@ -14,7 +14,7 @@ Windows용 리그 오브 레전드와 전략적 팀 전투(TFT) 도우미입니�
 
 [버전별 새 소식 보기 (프랑스어)](NOUVEAUTES.md)
 
-![앱 홈 화면](captures/accueil.png)
+![앱 홈 화면](captures/ko/accueil.png)
 
 ## 앱의 기능
 
@@ -46,11 +46,11 @@ Windows용 리그 오브 레전드와 전략적 팀 전투(TFT) 도우미입니�
 | **설정** | 앱의 화면과 언어, 업데이트, LoL 설정 프리셋: 키, 지도, 인터페이스, 소리, 그래픽. 원하는 만큼 만들고 다른 계정에도 클릭 한 번으로 적용합니다. |
 | **코칭** | 오버레이 페이지의 탭입니다. 화면에 보드를 열어 그림을 그리고, 글을 쓰고, 협곡 지도에 챔피언을 놓을 수 있습니다. `F11`로 열고 닫습니다. |
 
-![현재 TFT 덱](captures/tft.png)
+![현재 TFT 덱](captures/ko/tft.png)
 
-![TFT 오버레이](captures/overlay-favoris.png)
+![TFT 오버레이](captures/ko/overlay-tft.png)
 
-![LoL 게임 결산](captures/bilan.png)
+![LoL 게임 결산](captures/ko/bilan.png)
 
 화면의 플레이어는 가상입니다.
 

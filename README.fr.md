@@ -14,7 +14,7 @@ L'app est disponible en français, anglais, espagnol, allemand, chinois simplifi
 
 [Voir les nouveautés de chaque version](NOUVEAUTES.md)
 
-![Accueil de l'app](captures/accueil.png)
+![Accueil de l'app](captures/fr/accueil.png)
 
 ## Ce que fait l'app
 
@@ -46,11 +46,11 @@ Une explication par case du menu, à gauche de la fenêtre, puis le coaching.
 | **Réglages** | L'apparence et la langue de l'app, les mises à jour et tes presets de paramètres LoL : touches, carte, interface, son et graphismes. Tu en crées autant que tu veux et tu les appliques d'un clic, même sur un autre compte. |
 | **Coaching** | Un onglet de la page Overlays. Il ouvre un tableau sur l'écran pour dessiner, écrire, ou placer des champions sur la carte de la Faille. `F11` l'ouvre et le ferme. |
 
-![Compos TFT du moment](captures/tft.png)
+![Compos TFT du moment](captures/fr/tft.png)
 
-![Overlay TFT](captures/overlay-favoris.png)
+![Overlay TFT](captures/fr/overlay-tft.png)
 
-![Bilan d'une partie de LoL](captures/bilan.png)
+![Bilan d'une partie de LoL](captures/fr/bilan.png)
 
 Les joueurs montrés sont fictifs.
 
