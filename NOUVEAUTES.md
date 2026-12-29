@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.54.0 · 29 décembre 2026
+
+- **Boutique de Mes builds** : elle ressemble maintenant à celle de LoL. Un onglet montre tous les objets, un autre les plus joués sur le champion du build, et il y en a un par classe : combattants, tireurs, assassins, mages, tanks et supports.
+- **Objets rangés comme en jeu** : départ, consommables, bottes, basiques, épiques et légendaires, du moins cher au plus cher, avec le prix sous chaque objet. La recherche passe par tous les objets, quel que soit l'onglet.
+- **Slogan dans ta langue** : le logo du slogan, sur l'accueil, suit maintenant la langue de l'app.
+
 ## 0.53.0 · 29 décembre 2026
 
 - **L'app en sept langues** : français, anglais, espagnol, allemand, chinois, coréen et japonais. Change de langue avec le globe en haut de la fenêtre, ou dans Réglages > Apparence. L'app et l'overlay changent tout de suite, sans redémarrer.
