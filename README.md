@@ -1,122 +1,126 @@
-![Logo MLM](captures/logo.png)
+![MLM logo](captures/logo.png)
+
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
 
 # ModeurLolManager
 
-Un compagnon pour League of Legends et Teamfight Tactics, sur Windows. Il réunit tes stats, la préparation de tes parties et plusieurs overlays à afficher par-dessus le jeu.
+A companion for League of Legends and Teamfight Tactics, on Windows. It brings together your stats, your game preparation and several overlays to display on top of the game.
 
 <!-- version -->
-**[Télécharger la version 0.52.1 pour Windows](ModeurLolManager-0.52.1-windows.zip?raw=true)**
+**[Download version 0.53.0 for Windows](ModeurLolManager-0.53.0-windows.zip?raw=true)**
 <!-- /version -->
 
-[Voir les nouveautés de chaque version](NOUVEAUTES.md)
+The app is available in English, French, Spanish, German, Simplified Chinese, Korean and Japanese. Choose your language with the globe at the top of the window, or in **Settings > Appearance**.
 
-![Accueil de l'app](captures/accueil.png)
+[See what's new in each version (in French)](NOUVEAUTES.md)
 
-## Ce que fait l'app
+![App home page](captures/accueil.png)
 
-- **Avant la partie** : des builds, des runes et des conseils pour préparer ta sélection sur LoL, et les compos du moment pour TFT.
-- **Pendant la partie** : plusieurs overlays, pour LoL et pour TFT. Tu choisis ce qu'ils affichent et tu les places où tu veux.
-- **Après la partie** : ton historique, un bilan et ta progression.
+## What the app does
 
-L'app a aussi un tableau de coaching, un enregistreur de parties et des thèmes de saison.
+- **Before the game**: builds, runes and tips to prepare your champ select in LoL, and the current comps for TFT.
+- **During the game**: several overlays, for LoL and for TFT. You choose what they show and place them where you want.
+- **After the game**: your history, a report and your progress.
 
-## Les pages de l'app
+The app also has a coaching board, a game recorder and seasonal themes.
 
-Une explication par case du menu, à gauche de la fenêtre, puis le coaching.
+## The app's pages
 
-| Page | À quoi elle sert |
+One explanation per menu entry, on the left of the window, then coaching.
+
+| Page | What it's for |
 |---|---|
-| **Accueil** | Ton résumé, pour LoL ou pour TFT : tes rangs, ta forme récente, tes champions du moment et tes dernières parties. |
-| **Profil** | Ton historique, tes stats par champion et ta maîtrise. Clique sur une partie pour voir son détail. La recherche en haut ouvre le profil d'un autre joueur de ton serveur. |
-| **Progression** | Le bilan de chaque partie, comparé à tes moyennes, et l'évolution de ton jeu : LP, winrates par champion et par rôle. Tu peux aussi te fixer des objectifs. |
-| **Champions** | La fiche de chaque champion : tes stats avec lui, ses runes et son build. Choisis entre la Faille, l'ARAM, l'ARAM du chaos (Mayhem) et l'Arena. |
-| **Mes pools** | Les champions que tu aimes jouer à un poste, 6 au plus par pool. Pendant la sélection, l'app compare ceux du pool actif et t'en conseille un. |
-| **Mes builds** | Tes propres pages de runes et tes propres objets pour un champion. Tu les importes dans LoL en un clic. |
-| **Matchups** | Ton duel face à un champion : un conseil, le winrate de ce duel, les runes et les objets joués contre lui. Tu peux y écrire tes notes, que tu retrouves pendant la sélection et en partie. |
-| **Counter pick** | Les meilleurs choix contre un champion, les moments où il est le plus fort, et des conseils pour chaque champion de ton pool. Pendant la sélection, clique sur un adversaire pour ouvrir sa fiche. |
-| **Sélection** | S'ouvre pendant la sélection des champions. Elle montre les choix et les bannissements, ton pool, le winrate de ton duel, et le build et les runes à importer. |
-| **En partie** | S'ouvre au début de la partie. Elle montre ton build conseillé, tes notes, et une carte par joueur avec son rang, ses winrates et son KDA. |
-| **TFT** | Les compos du moment, avec leurs objets et leurs synergies, et la fiche de chaque personnage. Tu peux créer tes propres compos et mettre tes préférées en favori. |
-| **Vidéos** | L'enregistreur d'écran, à activer ici pour LoL, TFT ou les deux. Il filme tes parties tout seul et garde des clips de tes éliminations sur LoL, ou des 30 dernières secondes avec `F6`. Tu choisis la qualité, le son, le dossier et la place à ne pas dépasser. |
-| **Overlays** | Les panneaux affichés par-dessus le jeu, avec un affichage différent pour chaque mode. Tu choisis leur contenu, leur place, leur taille et leurs raccourcis, puis tu enregistres le tout en preset. |
-| **Réglages** | L'apparence de l'app, les mises à jour et tes presets de paramètres LoL : touches, carte, interface, son et graphismes. Tu en crées autant que tu veux et tu les appliques d'un clic, même sur un autre compte. |
-| **Coaching** | Un onglet de la page Overlays. Il ouvre un tableau sur l'écran pour dessiner, écrire, ou placer des champions sur la carte de la Faille. `F11` l'ouvre et le ferme. |
+| **Home** | Your summary, for LoL or for TFT: your ranks, your recent form, your current champions and your latest games. |
+| **Profile** | Your history, your stats by champion and your mastery. Click a game to see its details. The search at the top opens the profile of another player on your server. |
+| **Progress** | The report of each game, compared with your averages, and how your play evolves: LP, winrates by champion and by role. You can also set yourself goals. |
+| **Champions** | Each champion's sheet: your stats with them, their runes and their build. Choose between the Rift, ARAM, ARAM: Mayhem and Arena. |
+| **My pools** | The champions you like to play in a role, up to 6 per pool. During champ select, the app compares those of the active pool and recommends one. |
+| **My builds** | Your own rune pages and your own items for a champion. You import them into LoL in one click. |
+| **Matchups** | Your duel against a champion: a tip, the winrate of that duel, the runes and items played against them. You can write your notes there and find them again during champ select and in game. |
+| **Counter pick** | The best picks against a champion, the moments when they are strongest, and tips for each champion in your pool. During champ select, click an opponent to open their sheet. |
+| **Champ select** | Opens during champ select. It shows the picks and bans, your pool, the winrate of your duel, and the build and runes to import. |
+| **In game** | Opens at the start of the game. It shows your recommended build, your notes, and a card per player with their rank, winrates and KDA. |
+| **TFT** | The current comps, with their items and traits, and a sheet for each unit. You can create your own comps and add your preferred ones to your favorites. |
+| **Videos** | The screen recorder, to turn on here for LoL, TFT or both. It films your games by itself and keeps clips of your kills in LoL, or of the last 30 seconds with `F6`. You choose the quality, the sound, the folder and the maximum space. |
+| **Overlays** | The panels shown on top of the game, with a different display for each mode. You choose their content, position, size and hotkeys, then save it all as a preset. |
+| **Settings** | The app's appearance and language, updates and your LoL settings presets: keys, map, interface, sound and graphics. Create as many as you want and apply them in one click, even on another account. |
+| **Coaching** | A tab of the Overlays page. It opens a board on the screen to draw, write, or place champions on the map of the Rift. `F11` opens and closes it. |
 
-![Compos TFT du moment](captures/tft.png)
+![Current TFT comps](captures/tft.png)
 
-![Overlay TFT](captures/overlay-favoris.png)
+![TFT overlay](captures/overlay-favoris.png)
 
-![Bilan d'une partie de LoL](captures/bilan.png)
+![Report of a LoL game](captures/bilan.png)
 
-Les joueurs montrés sont fictifs.
+The players shown are made up.
 
-## Installer
+## Install
 
-1. Télécharge le zip, puis fais un clic droit dessus et choisis « Extraire tout ». Mets le dossier à un endroit où il restera, par exemple dans tes documents.
-2. Dans LoL, choisis le mode d'affichage **Sans bordure**. Dans TFT, le plein écran convient.
-3. Ouvre le client LoL, puis lance `modeur-lol-manager.exe`.
+1. Download the zip, then right-click it and choose “Extract all”. Put the folder somewhere it will stay, for example in your documents.
+2. In LoL, choose the **Borderless** display mode. In TFT, fullscreen works fine.
+3. Open the LoL client, then run `modeur-lol-manager.exe`.
 
-Garde le client LoL ouvert, même pour TFT : c'est là que l'app lit tes stats.
+Keep the LoL client open, even for TFT: that's where the app reads your stats.
 
-L'app n'est pas signée, donc Windows peut afficher un écran bleu. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
+The app isn't signed, so Windows may show a blue screen. Click “More info”, then “Run anyway”.
 
-Ensuite, l'app se met à jour toute seule, sauf si tu le désactives dans **Réglages > Mises à jour**. Après chaque mise à jour, elle te montre ce qui a changé.
+After that, the app updates itself, unless you turn it off in **Settings > Updates**. After each update, it shows you what changed.
 
-## Raccourcis
+## Hotkeys
 
-| Touche | Effet |
+| Key | Effect |
 |---|---|
-| `F6` | Garde les 30 dernières secondes en vidéo, si l'enregistreur est allumé |
-| `F7` | Masque ou réaffiche tout l'overlay |
-| `F9` | Affiche ou masque certains panneaux de LoL, ou réduit celui de TFT |
-| `F10` | Déplace les panneaux à l'écran |
-| `F11` | Ouvre ou ferme le tableau de coaching. `Échap` le ferme aussi |
+| `F6` | Keeps the last 30 seconds as a video, if the recorder is on |
+| `F7` | Hides or shows the whole overlay |
+| `F9` | Shows or hides some LoL panels, or collapses the TFT one |
+| `F10` | Moves the panels on the screen |
+| `F11` | Opens or closes the coaching board. `Esc` also closes it |
 
-Les touches se changent dans **Overlays > Général > Raccourcis**.
+Keys can be changed in **Overlays > General > Hotkeys**.
 
-## Calendrier des thèmes de saison
+## Seasonal theme calendar
 
-| Thème | Dates |
+| Theme | Dates |
 |---|---|
-| Nouvel An | 31 décembre et 1er janvier |
-| Nouvel An lunaire | Selon l'année, voir plus bas |
-| Saint-Valentin | Du 10 au 15 février |
-| Saint-Patrick | 17 mars |
-| Pâques | Selon l'année, voir plus bas |
-| Poisson d'avril | 1er avril |
-| Aïd al-Adha | Selon l'année, voir plus bas |
-| 14 Juillet | Du 13 au 15 juillet |
-| Été | Du 16 juillet au 31 août |
-| Halloween | Du 15 octobre au 2 novembre, sauf le 27 octobre |
-| Anniversaire de LoL | 27 octobre |
-| Worlds | Du 3 au 15 novembre |
-| Noël | Du 1er décembre au 6 janvier, sauf pendant le Nouvel An |
+| New Year | December 31, January 1 |
+| Lunar New Year | Depends on the year, see below |
+| Valentine's Day | February 10 to 15 |
+| St. Patrick's Day | March 17 |
+| Easter | Depends on the year, see below |
+| April Fools | April 1 |
+| Eid al-Adha | Depends on the year, see below |
+| Bastille Day | July 13 to 15 |
+| Summer | July 16 to August 31 |
+| Halloween | October 15 to November 2, except October 27 |
+| LoL anniversary | October 27 |
+| Worlds | November 3 to 15 |
+| Christmas | December 1 to January 6, except during New Year |
 
-Les thèmes reviennent chaque année, sans mise à jour. Ces trois-là changent de dates :
+Themes come back every year, without an update. These three change dates:
 
-| Année | Nouvel An lunaire | Pâques | Aïd al-Adha |
+| Year | Lunar New Year | Easter | Eid al-Adha |
 |---|---|---|---|
-| 2027 | 5 au 9 février | 20 au 29 mars | 15 au 19 mai |
-| 2028 | 25 au 31 janvier | 8 au 17 avril | 4 au 8 mai |
-| 2029 | 12, 13 et 16 au 18 février | 24 au 31 mars et 2 avril | 23 au 27 avril |
-| 2030 | 2 au 8 février | 17 au 22 avril | 12 au 16 avril |
-| 2031 | 22 au 28 janvier | 6 au 14 avril | 2 au 5 avril |
-| 2032 | 10, 11 et 16 février | 20 mars et 26 au 29 mars | 21 au 25 mars |
-| 2033 | 30 janvier au 5 février | 9 au 18 avril | 10 au 14 mars |
-| 2034 | 18 au 24 février | 2 au 10 avril | 28 février au 4 mars |
-| 2035 | 7 au 9 février | 18 au 26 mars | 17 au 21 février |
-| 2036 | 27 janvier au 2 février | 5 au 14 avril | 6 au 10 février |
-| 2037 | 15 au 20 février | 28 au 31 mars et 2 au 6 avril | 25 au 29 janvier |
+| 2027 | February 5 to 9 | March 20 to 29 | May 15 to 19 |
+| 2028 | January 25 to 31 | April 8 to 17 | May 4 to 8 |
+| 2029 | February 12, February 13, February 16 to 18 | March 24 to 31, April 2 | April 23 to 27 |
+| 2030 | February 2 to 8 | April 17 to 22 | April 12 to 16 |
+| 2031 | January 22 to 28 | April 6 to 14 | April 2 to 5 |
+| 2032 | February 10, February 11, February 16 | March 20, March 26 to 29 | March 21 to 25 |
+| 2033 | January 30 to February 5 | April 9 to 18 | March 10 to 14 |
+| 2034 | February 18 to 24 | April 2 to 10 | February 28 to March 4 |
+| 2035 | February 7 to 9 | March 18 to 26 | February 17 to 21 |
+| 2036 | January 27 to February 2 | April 5 to 14 | February 6 to 10 |
+| 2037 | February 15 to 20 | March 28 to 31, April 2 to 6 | January 25 to 29 |
 
-Quand le Nouvel An lunaire tombe pendant la Saint-Valentin, il garde sa veille et son premier jour, et la Saint-Valentin garde le 14 février. Le 1er avril reste au Poisson d'avril, même pendant Pâques.
+When Lunar New Year falls during Valentine's Day, it keeps its eve and its first day, and Valentine's Day keeps February 14. April 1 always goes to April Fools, even during Easter.
 
-L'Aïd al-Adha s'affiche de la veille à trois jours après, d'après le calendrier officiel saoudien. La fête peut bouger d'un jour selon le pays et l'observation de la lune : le thème couvre cet écart. S'il tombe pendant Pâques, il passe devant.
+Eid al-Adha is shown from the day before to three days after, based on the official Saudi calendar. The holiday can move by a day depending on the country and the sighting of the moon: the theme covers that gap. If it falls during Easter, it takes priority.
 
-## Bon à savoir
+## Good to know
 
-L'app n'injecte rien dans le jeu, ne lit pas sa mémoire et ne joue pas à ta place.
+The app injects nothing into the game, doesn't read its memory and doesn't play for you.
 
-Tes stats viennent du client LoL et de l'API du jeu, sur ton PC. Les statistiques générales viennent d'[OP.GG](https://op.gg), seulement si tu les actives, et ton nom ne lui est jamais envoyé.
+Your stats come from the LoL client and the game's API, on your PC. General statistics come from [OP.GG](https://op.gg), only if you turn them on, and your name is never sent to it.
 
 ---
 

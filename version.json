@@ -1,8 +1,9 @@
 {
-  "version": "0.52.1",
+  "version": "0.53.0",
   "notes": [
-    "Touches par champion dans les presets : un preset garde et remet maintenant les touches réglées pour un seul champion, et retire celles qu'il n'a pas. Les champions concernés sont écrits sous son nom.",
-    "Presets de la 0.52.0 à refaire : ils n'ont pas ces touches. Remets tes touches en jeu, puis clique sur les flèches du preset pour le remplacer.",
-    "Bouton « Appliquer » grisé : l'app dit pourquoi, et prévient quand un nouveau preset est identique à un autre."
+    "L'app en sept langues : français, anglais, espagnol, allemand, chinois, coréen et japonais. Change de langue avec le globe en haut de la fenêtre, ou dans Réglages > Apparence. L'app et l'overlay changent tout de suite, sans redémarrer.",
+    "Noms de champions, d'objets et de runes : ils viennent du client LoL et restent dans sa langue. Les nouveautés de chaque version restent en français.",
+    "Méga Gnar en partie : son icône s'affiche de nouveau, et tes timers ne repartent plus à zéro quand tu te transformes. Pareil pour les autres champions qui se transforment, comme Nidalee, Elise ou Shyvana.",
+    "Mes builds : les icônes d'objets, de runes et de fragments s'affichent maintenant même quand le client LoL est fermé. Le nom du build se choisit dès la création et se change dans un champ bien visible, et un bouton « Enregistrer » confirme que ton build est gardé."
   ]
 }
