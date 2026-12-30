@@ -2,6 +2,10 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.57.0 · 30 décembre 2026
+
+- **Les poros font des roulades** : dans les thèmes de saison, les petits poros traversent le décor en roulant, sortent d'un côté et reviennent par l'autre. Ceux du menu roulent aussi, et font une galipette quand tu cliques dessus.
+
 ## 0.56.0 · 30 décembre 2026
 
 - **Gangplank fête le Nouvel An** : dans le décor du thème, il ramasse un baril, le lance en l'air et tire dessus. Le baril éclate en feu d'artifice, et il éclate de rire.
