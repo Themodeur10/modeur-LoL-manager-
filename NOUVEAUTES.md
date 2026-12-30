@@ -2,6 +2,12 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.56.0 · 30 décembre 2026
+
+- **Gangplank fête le Nouvel An** : dans le décor du thème, il ramasse un baril, le lance en l'air et tire dessus. Le baril éclate en feu d'artifice, et il éclate de rire.
+- **Jinx fête le Nouvel An** : dans le décor du thème, elle empoigne son lance-roquettes requin, cherche une cible et tire. La roquette grimpe dans le ciel et éclate en feu d'artifice géant, une fois à droite, une fois à gauche, et chacun son tour avec Gangplank.
+- **Ziggs fête le Nouvel An** : dans le décor du thème, il lance son C4, court dessus et s'envole avec l'explosion. Il retombe, rigole, puis repart dans l'autre sens.
+
 ## 0.55.2 · 29 décembre 2026
 
 - **Thèmes de saison** : petites retouches.
