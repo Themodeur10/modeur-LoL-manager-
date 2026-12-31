@@ -7,7 +7,7 @@
 Windows用のLeague of LegendsとTeamfight Tactics（TFT）のサポートアプリです。戦績、試合の準備、ゲーム画面に重ねて表示する複数のオーバーレイをひとつにまとめています。
 
 <!-- version -->
-**[Windows版 0.57.0 をダウンロード](ModeurLolManager-0.57.0-windows.zip?raw=true)**
+**[Windows版 0.57.1 をダウンロード](ModeurLolManager-0.57.1-windows.zip?raw=true)**
 <!-- /version -->
 
 アプリは日本語、英語、フランス語、スペイン語、ドイツ語、簡体字中国語、韓国語に対応しています。ウィンドウ上部の地球アイコン、または **設定 > 外観** で言語を選べます。
