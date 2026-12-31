@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.58.0 · 31 décembre 2026
+
+- **Timer de la Téléportation de quête avec Tab** : quand la quête du haut donne la Téléportation à un adversaire, tiens Tab et clique sur son icône de quête. Tes alliés reçoivent le ping et le timer se lance, comme pour les deux autres sorts. Si la quête améliore sa Téléportation, le clic ne lance rien.
+- **À placer une fois** : dans Overlays, panneau Adversaires, « Placer l'icône de quête » montre à l'app où elle est, une fois contre chaque équipe.
+
 ## 0.57.1 · 31 décembre 2026
 
 - **LoL en plein écran** : l'app retire toutes ses fenêtres dès que la partie se lance, pour ne plus te renvoyer sur le bureau.

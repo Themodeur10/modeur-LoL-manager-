@@ -10,7 +10,7 @@
 Ein Begleiter für League of Legends und Teamfight Tactics unter Windows. Er vereint deine Statistiken, die Vorbereitung deiner Spiele und mehrere Overlays, die über dem Spiel angezeigt werden.
 
 <!-- version -->
-**[Version 0.57.1 für Windows herunterladen](ModeurLolManager-0.57.1-windows.zip?raw=true)**
+**[Version 0.58.0 für Windows herunterladen](ModeurLolManager-0.58.0-windows.zip?raw=true)**
 <!-- /version -->
 
 Die App gibt es auf Deutsch, Englisch, Französisch, Spanisch, vereinfachtem Chinesisch, Koreanisch und Japanisch. Die Sprache wählst du über den Globus oben im Fenster oder unter **Einstellungen > Aussehen**.
