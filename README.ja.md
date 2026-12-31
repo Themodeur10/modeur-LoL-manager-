@@ -1,3 +1,6 @@
+> [!WARNING]
+> **アプリを使うときは、LoLを全画面でプレイしないことを強くおすすめします。** このモードではオーバーレイが表示されません。LoLの画面モードは **ボーダーレス** を選んでください。ゲームはそのまま画面いっぱいに表示されます。TFTは全画面でも問題ありません。
+
 ![MLMのロゴ](captures/logo.png)
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · **日本語**

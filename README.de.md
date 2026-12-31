@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Spiele LoL mit der App nicht im Vollbild, davon raten wir dringend ab.** Die Overlays werden in diesem Modus nicht angezeigt. Wähle in LoL den Anzeigemodus **Randlos**: Das Spiel füllt trotzdem den ganzen Bildschirm. In TFT funktioniert Vollbild problemlos.
+
 ![MLM-Logo](captures/logo.png)
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · **Deutsch** · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md)

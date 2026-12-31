@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Do not play LoL in full screen with the app, it is really not recommended.** The overlays do not show in that mode. In LoL, choose the **Borderless** display mode: the game still fills the whole screen. In TFT, full screen works fine.
+
 ![MLM logo](captures/logo.png)
 
 **English** · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
