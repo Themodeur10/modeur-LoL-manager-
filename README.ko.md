@@ -1,3 +1,6 @@
+> [!WARNING]
+> **앱을 사용할 때 LoL을 전체 화면으로 플레이하는 것은 절대 권장하지 않습니다.** 이 모드에서는 오버레이가 표시되지 않습니다. LoL에서 화면 모드를 **테두리 없음**으로 선택하세요. 게임은 그대로 화면 전체를 채웁니다. TFT는 전체 화면에서도 문제없습니다.
+
 ![MLM 로고](captures/logo.png)
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [简体中文](README.zh.md) · **한국어** · [日本語](README.ja.md)

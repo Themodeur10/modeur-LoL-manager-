@@ -1,3 +1,6 @@
+> [!WARNING]
+> **No juegues a LoL en pantalla completa con la aplicación, no es nada recomendable.** Los overlays no se muestran en ese modo. En LoL, elige el modo de pantalla **Sin bordes**: el juego sigue ocupando toda la pantalla. En TFT, la pantalla completa funciona bien.
+
 ![Logo de MLM](captures/logo.png)
 
 [English](README.md) · [Français](README.fr.md) · **Español** · [Deutsch](README.de.md) · [简体中文](README.zh.md) · [한국어](README.ko.md) · [日本語](README.ja.md)

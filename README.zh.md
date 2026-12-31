@@ -1,3 +1,6 @@
+> [!WARNING]
+> **使用本应用时，强烈不建议以全屏模式玩 LoL。** 悬浮层在该模式下不会显示。请在 LoL 中选择 **无边框** 显示模式，游戏画面仍会占满整个屏幕。云顶之弈可以正常使用全屏。
+
 ![MLM 标志](captures/logo.png)
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · **简体中文** · [한국어](README.ko.md) · [日本語](README.ja.md)
