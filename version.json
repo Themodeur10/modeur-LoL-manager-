@@ -1,6 +1,7 @@
 {
-  "version": "0.57.0",
+  "version": "0.57.1",
   "notes": [
-    "Les poros font des roulades : dans les thèmes de saison, les petits poros traversent le décor en roulant, sortent d'un côté et reviennent par l'autre. Ceux du menu roulent aussi, et font une galipette quand tu cliques dessus."
+    "LoL en plein écran : l'app retire toutes ses fenêtres dès que la partie se lance, pour ne plus te renvoyer sur le bureau.",
+    "Passer en « Sans bordure » d'un clic : si LoL est réglé en plein écran, l'accueil propose de changer de mode. Le jeu remplit toujours tout l'écran, et l'overlay s'affiche."
   ]
 }

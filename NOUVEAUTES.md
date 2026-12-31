@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.57.1 · 31 décembre 2026
+
+- **LoL en plein écran** : l'app retire toutes ses fenêtres dès que la partie se lance, pour ne plus te renvoyer sur le bureau.
+- **Passer en « Sans bordure » d'un clic** : si LoL est réglé en plein écran, l'accueil propose de changer de mode. Le jeu remplit toujours tout l'écran, et l'overlay s'affiche.
+
 ## 0.57.0 · 30 décembre 2026
 
 - **Les poros font des roulades** : dans les thèmes de saison, les petits poros traversent le décor en roulant, sortent d'un côté et reviennent par l'autre. Ceux du menu roulent aussi, et font une galipette quand tu cliques dessus.
