@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.59.0 · 1 janvier 2027
+
+- **Déplacer plusieurs panneaux ensemble** : dans Overlays > Disposition, trace un cadre à la souris autour des panneaux, comme sur un bureau, ou choisis-les avec Ctrl ou Maj + clic. Glisse-en un et les autres suivent, en gardant leurs écarts.
+- **Agir sur tout le groupe** : les flèches, Suppr, « Masquer » et « D'origine » s'appliquent à tous les panneaux choisis. Un clic dans le vide annule le choix.
+
 ## 0.58.0 · 31 décembre 2026
 
 - **Timer de la Téléportation de quête avec Tab** : quand la quête du haut donne la Téléportation à un adversaire, tiens Tab et clique sur son icône de quête. Tes alliés reçoivent le ping et le timer se lance, comme pour les deux autres sorts. Si la quête améliore sa Téléportation, le clic ne lance rien.
