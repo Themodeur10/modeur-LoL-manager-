@@ -2,6 +2,18 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.61.0 · 1 janvier 2027
+
+- **Ton téléphone relié à MLM** : lance la queue, accepte la partie, bannis et choisis ton champion depuis ton téléphone, sur le même réseau que ton PC. Tout se règle dans le menu Téléphone, sous Overlays : allume-le et scanne le code.
+- **Runes conseillées** : une fois ton champion verrouillé, mets les runes conseillées par MLM depuis le téléphone.
+- **Accueil, Profil et Progression** : ton historique, le détail de chaque partie, tes rangs et tes courbes sont aussi sur le téléphone.
+- **Appli Android** : la page du téléphone te la donne, et elle scanne le code QR de MLM. Elle sonne dès qu'une partie est trouvée, même écran éteint, avec un bouton « Accepter » sur la notification.
+- **iPhone** : la même page s'ajoute à l'écran d'accueil. Garde l'écran allumé pour entendre l'alerte.
+
+## 0.60.0 · 1 janvier 2027
+
+- **Accepter les matchs automatiquement** : allume l'interrupteur sur l'accueil, et l'app accepte le match dès que la file en trouve un, même si tu t'es éloigné. Tu as 2 ou 3 secondes pour refuser toi-même, et il reste à revenir pour la sélection. Coupé au départ.
+
 ## 0.59.0 · 1 janvier 2027
 
 - **Déplacer plusieurs panneaux ensemble** : dans Overlays > Disposition, trace un cadre à la souris autour des panneaux, comme sur un bureau, ou choisis-les avec Ctrl ou Maj + clic. Glisse-en un et les autres suivent, en gardant leurs écarts.
