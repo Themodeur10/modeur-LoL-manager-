@@ -2,6 +2,11 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.62.0 · 2 janvier 2027
+
+- **Échange de rôle depuis le téléphone** : pendant la sélection, touche un coéquipier marqué ⇄ pour lui demander son rôle. Une demande reçue sonne, et tu l'acceptes ou la refuses d'un appui.
+- **Tes runes sur le téléphone** : l'onglet Runes crée et modifie tes pages, les mêmes que dans « Mes builds » sur ton PC. Mets-les dans LoL quand tu veux, ou pendant la sélection une fois ton champion verrouillé, aussi en ARAM.
+
 ## 0.61.0 · 1 janvier 2027
 
 - **Ton téléphone relié à MLM** : lance la queue, accepte la partie, bannis et choisis ton champion depuis ton téléphone, sur le même réseau que ton PC. Tout se règle dans le menu Téléphone, sous Overlays : allume-le et scanne le code.

@@ -10,7 +10,7 @@
 适用于 Windows 的英雄联盟和云顶之弈助手。它集合了你的数据、赛前准备，以及多个可显示在游戏上方的悬浮层。
 
 <!-- version -->
-**[下载 Windows 版 0.61.0](ModeurLolManager-0.61.0-windows.zip?raw=true)**
+**[下载 Windows 版 0.62.0](ModeurLolManager-0.62.0-windows.zip?raw=true)**
 <!-- /version -->
 
 应用支持简体中文、英语、法语、西班牙语、德语、韩语和日语。点击窗口顶部的地球图标，或在 **设置 > 外观** 中选择语言。
