@@ -1,10 +1,7 @@
 {
-  "version": "0.61.0",
+  "version": "0.62.0",
   "notes": [
-    "Ton téléphone relié à MLM : lance la queue, accepte la partie, bannis et choisis ton champion depuis ton téléphone, sur le même réseau que ton PC. Tout se règle dans le menu Téléphone, sous Overlays : allume-le et scanne le code.",
-    "Runes conseillées : une fois ton champion verrouillé, mets les runes conseillées par MLM depuis le téléphone.",
-    "Accueil, Profil et Progression : ton historique, le détail de chaque partie, tes rangs et tes courbes sont aussi sur le téléphone.",
-    "Appli Android : la page du téléphone te la donne, et elle scanne le code QR de MLM. Elle sonne dès qu'une partie est trouvée, même écran éteint, avec un bouton « Accepter » sur la notification.",
-    "iPhone : la même page s'ajoute à l'écran d'accueil. Garde l'écran allumé pour entendre l'alerte."
+    "Échange de rôle depuis le téléphone : pendant la sélection, touche un coéquipier marqué ⇄ pour lui demander son rôle. Une demande reçue sonne, et tu l'acceptes ou la refuses d'un appui.",
+    "Tes runes sur le téléphone : l'onglet Runes crée et modifie tes pages, les mêmes que dans « Mes builds » sur ton PC. Mets-les dans LoL quand tu veux, ou pendant la sélection une fois ton champion verrouillé, aussi en ARAM."
   ]
 }
