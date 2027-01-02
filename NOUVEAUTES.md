@@ -2,6 +2,21 @@
 
 Les changements de chaque version de ModeurLolManager, de la plus récente à la plus ancienne.
 
+## 0.64.0 · 2 janvier 2027
+
+- **Choisir son skin dans MLM** : une fois ton champion verrouillé, tes skins s'affichent en haut de Sélection. Clique sur celui que tu veux, puis sur un chroma si tu en as. Ça marche aussi en ARAM et en Arena.
+- **Tes skins sur le téléphone** : pendant la sélection, l'onglet « Skins » est à côté de « Runes », et l'illustration du skin s'affiche en grand. Un rond de couleurs marque ceux qui ont des chromas.
+- **Qui choisit quand** : le téléphone aligne les dix choix de la sélection de gauche à droite, numérotés, du first pick au last pick. Ton équipe est au-dessus de la ligne, l'équipe adverse en dessous, et le tour en cours s'allume. Il te dit aussi combien de choix passent avant toi.
+- **Tous les échanges** : touche un coéquipier marqué ⇄ pour échanger ton rôle, ton tour de choix ou ton champion.
+- **Sorts d'invocateur sur le téléphone** : touche un de tes deux sorts pour le changer.
+- **ARAM sur le téléphone** : prends un champion du banc ou relance le tien.
+- **Icônes de rôle sur le téléphone** : celles de LoL remplacent les noms des rôles partout.
+- **Chrono corrigé** : le temps restant de la sélection ne remonte plus, sur le téléphone comme sur PC.
+
+## 0.63.0 · 2 janvier 2027
+
+- **Modifier ses runes pendant la sélection** : sur le téléphone, passe de « Champion » à « Runes » à tout moment de la sélection. Pars des runes conseillées, d'une de tes pages ou d'une page vide, change ce que tu veux et mets-les dans LoL. Ton tour te ramène aux champions.
+
 ## 0.62.0 · 2 janvier 2027
 
 - **Échange de rôle depuis le téléphone** : pendant la sélection, touche un coéquipier marqué ⇄ pour lui demander son rôle. Une demande reçue sonne, et tu l'acceptes ou la refuses d'un appui.
