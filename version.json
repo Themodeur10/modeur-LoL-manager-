@@ -1,7 +1,13 @@
 {
-  "version": "0.62.0",
+  "version": "0.64.0",
   "notes": [
-    "Échange de rôle depuis le téléphone : pendant la sélection, touche un coéquipier marqué ⇄ pour lui demander son rôle. Une demande reçue sonne, et tu l'acceptes ou la refuses d'un appui.",
-    "Tes runes sur le téléphone : l'onglet Runes crée et modifie tes pages, les mêmes que dans « Mes builds » sur ton PC. Mets-les dans LoL quand tu veux, ou pendant la sélection une fois ton champion verrouillé, aussi en ARAM."
+    "Choisir son skin dans MLM : une fois ton champion verrouillé, tes skins s'affichent en haut de Sélection. Clique sur celui que tu veux, puis sur un chroma si tu en as. Ça marche aussi en ARAM et en Arena.",
+    "Tes skins sur le téléphone : pendant la sélection, l'onglet « Skins » est à côté de « Runes », et l'illustration du skin s'affiche en grand. Un rond de couleurs marque ceux qui ont des chromas.",
+    "Qui choisit quand : le téléphone aligne les dix choix de la sélection de gauche à droite, numérotés, du first pick au last pick. Ton équipe est au-dessus de la ligne, l'équipe adverse en dessous, et le tour en cours s'allume. Il te dit aussi combien de choix passent avant toi.",
+    "Tous les échanges : touche un coéquipier marqué ⇄ pour échanger ton rôle, ton tour de choix ou ton champion.",
+    "Sorts d'invocateur sur le téléphone : touche un de tes deux sorts pour le changer.",
+    "ARAM sur le téléphone : prends un champion du banc ou relance le tien.",
+    "Icônes de rôle sur le téléphone : celles de LoL remplacent les noms des rôles partout.",
+    "Chrono corrigé : le temps restant de la sélection ne remonte plus, sur le téléphone comme sur PC."
   ]
 }
